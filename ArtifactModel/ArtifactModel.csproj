@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>ScanPay.Artifact.Model</AssemblyName>
+    <RootNamespace>ScanPay.Artifact.Model</RootNamespace>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DataModel\DataModel.csproj" />
+    <ProjectReference Include="..\UtilityModel\UtilityModel.csproj" />
+    <PackageReference Include="AWSSDK.SecretsManager" Version="4.0.0" />
+    <PackageReference Include="AWSSDK.CloudFront" Version="4.0.0" />
+  </ItemGroup>
+</Project>

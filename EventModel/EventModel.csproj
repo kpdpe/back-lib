@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>ScanPay.Event.Model</AssemblyName>
+    <RootNamespace>ScanPay.Event.Model</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="EventOperation.cs~RF263547d.TMP" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AuctionModel\AuctionModel.csproj" />
+    <ProjectReference Include="..\DataModel\DataModel.csproj" />
+    <ProjectReference Include="..\NotificationModel\NotificationModel.csproj" />
+    <ProjectReference Include="..\PromoCodeModel\PromoCodeModel.csproj" />
+    <ProjectReference Include="..\QueueModel\QueueModel.csproj" />
+    <ProjectReference Include="..\RaffleModel\RaffleModel.csproj" />
+    <ProjectReference Include="..\UtilityModel\UtilityModel.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>ScanPay.File.Model</AssemblyName>
+    <RootNamespace>ScanPay.File.Model</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Request\GetCardImageRequest.cs" />
+    <Compile Remove="Request\GetDisplayImagePathsRequest.cs" />
+    <Compile Remove="Request\GetDisplayImageRequest.cs" />
+    <Compile Remove="Request\GetDisplayImagesRequest.cs" />
+    <Compile Remove="Request\GetLogoImageRequest.cs" />
+    <Compile Remove="Request\GetLogoRequest.cs" />
+    <Compile Remove="Request\GetMenuImageRequest.cs" />
+    <Compile Remove="Request\GetProfileImagePathRequest.cs" />
+    <Compile Remove="Request\GetProfileImageRequest.cs" />
+    <Compile Remove="Request\GetProjectImageRequest.cs" />
+    <Compile Remove="Request\GetQRCodeImageRequest.cs" />
+    <Compile Remove="Request\GetQRCodeRequest.cs" />
+    <Compile Remove="Request\GetReceiptImageRequest.cs" />
+    <Compile Remove="Request\UploadCardImageRequest.cs" />
+    <Compile Remove="Request\UploadDisplayImageRequest.cs" />
+    <Compile Remove="Request\UploadLogoImageRequest.cs" />
+    <Compile Remove="Request\UploadMenuImageRequest.cs" />
+    <Compile Remove="Request\UploadProfileImageRequest.cs" />
+    <Compile Remove="Request\UploadProjectImageRequest.cs" />
+    <Compile Remove="Request\UploadQRCodeImageRequest.cs" />
+    <Compile Remove="Request\UploadReceiptImageRequest.cs" />
+    <Compile Remove="Response\GetDisplayImagePathsResponse.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DataModel\DataModel.csproj" />
+    <ProjectReference Include="..\UtilityModel\UtilityModel.csproj" />
+  </ItemGroup>
+
+</Project>

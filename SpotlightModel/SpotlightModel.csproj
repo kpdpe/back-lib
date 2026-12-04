@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>ScanPay.Spotlight.Model</AssemblyName>
+    <RootNamespace>ScanPay.Spotlight.Model</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AccountModel\AccountModel.csproj" />
+    <ProjectReference Include="..\DataModel\DataModel.csproj" />
+    <ProjectReference Include="..\OrganizationModel\OrganizationModel.csproj" />
+    <ProjectReference Include="..\QueueModel\QueueModel.csproj" />
+    <ProjectReference Include="..\UtilityModel\UtilityModel.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Response\" />
+  </ItemGroup>
+
+</Project>

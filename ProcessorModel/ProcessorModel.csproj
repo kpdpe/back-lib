@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>ScanPay.Processor.Model</AssemblyName>
+    <RootNamespace>ScanPay.Processor.Model</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="ACHBankInfo.cs" />
+    <Compile Remove="Card.cs" />
+    <Compile Remove="CardToken - Copy.cs" />
+    <Compile Remove="DOB.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DataModel\DataModel.csproj" />
+    <ProjectReference Include="..\UtilityModel\UtilityModel.csproj" />
+  </ItemGroup>
+
+</Project>

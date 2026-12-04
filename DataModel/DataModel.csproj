@@ -1,0 +1,200 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>ScanPay.DataModel.Model</AssemblyName>
+    <RootNamespace>ScanPay.DataModel.Model</RootNamespace>
+	  <Nullable>enable</Nullable>  
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AngleSharp" Version="1.7.2" />
+    <Compile Remove="AI\Journey\Task\**" />
+    <Compile Remove="Crypto\**" />
+    <Compile Remove="Datasource\**" />
+    <Compile Remove="SQL\**" />
+    <EmbeddedResource Remove="AI\Journey\Task\**" />
+    <EmbeddedResource Remove="Crypto\**" />
+    <EmbeddedResource Remove="Datasource\**" />
+    <EmbeddedResource Remove="SQL\**" />
+    <None Remove="AI\Journey\Task\**" />
+    <None Remove="Crypto\**" />
+    <None Remove="Datasource\**" />
+    <None Remove="SQL\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Remove="AI\Image\AIImageStatus.cs" />
+    <Compile Remove="AI\Journey\Create\Campaign\CampaignJourneyDefinition.cs" />
+    <Compile Remove="AI\Journey\Create\Event\EventFundraiserTypeHelper.cs" />
+    <Compile Remove="AI\Journey\Create\Event\EventJourneyDefinition.cs" />
+    <Compile Remove="AI\Journey\Create\JourneyAction.cs" />
+    <Compile Remove="AI\Journey\FormUI\JourneyClientCapabilities.cs" />
+    <Compile Remove="AI\Journey\FormUI\JourneyUIAction.cs" />
+    <Compile Remove="AI\Journey\JourneyParameterHelper.cs" />
+    <Compile Remove="Business Objects\BaseLambdaClient.cs" />
+    <Compile Remove="Business Objects\BillDetails.cs" />
+    <Compile Remove="Business Objects\DailyLimitAndFee.cs" />
+    <Compile Remove="Business Objects\DailyOrganizationOverview.cs" />
+    <Compile Remove="Business Objects\DailyUserOverview.cs" />
+    <Compile Remove="Business Objects\FeesStructure.cs" />
+    <Compile Remove="Business Objects\Investor.cs" />
+    <Compile Remove="Business Objects\Membership.cs" />
+    <Compile Remove="Business Objects\MonthlyOrganizationOverview.cs" />
+    <Compile Remove="Business Objects\MonthlyUserOverview.cs" />
+    <Compile Remove="Business Objects\OnlineRetailDetail.cs" />
+    <Compile Remove="Business Objects\OrganizationOverview.cs" />
+    <Compile Remove="Business Objects\OverviewCycle.cs" />
+    <Compile Remove="Business Objects\ProjectTerms.cs" />
+    <Compile Remove="Business Objects\ReceiptDetail.cs" />
+    <Compile Remove="Business Objects\ReceiptRequest.cs" />
+    <Compile Remove="Business Objects\ReloadableCardRules.cs" />
+    <Compile Remove="Business Objects\SocialLogin.cs" />
+    <Compile Remove="Business Objects\TableQRCode.cs" />
+    <Compile Remove="Business Objects\TransactionOverview.cs" />
+    <Compile Remove="Business Objects\TransactionRevenue.cs" />
+    <Compile Remove="Business Objects\UserOverview.cs" />
+    <Compile Remove="Business Objects\WeeklyOrganizationOverview.cs" />
+    <Compile Remove="Business Objects\WeeklyUserOverview.cs" />
+    <Compile Remove="Business Objects\YearlyOrganizationOverview.cs" />
+    <Compile Remove="Business Objects\YearlyUserOverview.cs" />
+    <Compile Remove="Community\CommunitCampaign.cs" />
+    <Compile Remove="CRMOperation.cs" />
+    <Compile Remove="Data\BillingCycle.cs" />
+    <Compile Remove="Data\BulletinImage.cs" />
+    <Compile Remove="Data\BulletinVideo.cs" />
+    <Compile Remove="Data\BusinessSettings.cs" />
+    <Compile Remove="Data\CoinPocketStatus.cs" />
+    <Compile Remove="Data\DataSourceSetting.cs" />
+    <Compile Remove="Data\DocumentHRef.cs" />
+    <Compile Remove="Data\ExchangeRate.cs" />
+    <Compile Remove="Data\FeesDb.cs" />
+    <Compile Remove="Data\FreeTrial.cs" />
+    <Compile Remove="Data\FundingDetails.cs" />
+    <Compile Remove="Data\FundingMethod.cs" />
+    <Compile Remove="Data\FundingStatus.cs" />
+    <Compile Remove="Data\FundingType.cs" />
+    <Compile Remove="Data\ImageHRef.cs" />
+    <Compile Remove="Data\InvestmentType.cs" />
+    <Compile Remove="Data\LoyaltyOfferType.cs" />
+    <Compile Remove="Data\LoyaltyStatus.cs" />
+    <Compile Remove="Data\MembershipType_bak.cs" />
+    <Compile Remove="Data\PromoCodeTracking.cs" />
+    <Compile Remove="Data\PurchasedCardType.cs" />
+    <Compile Remove="Data\ReferralDiscount.cs" />
+    <Compile Remove="Data\ReloadableCardTypes.cs" />
+    <Compile Remove="Data\SubscriptionPlan.cs" />
+    <Compile Remove="Data\SubscriptionType_bak.cs" />
+    <Compile Remove="Data\RunwayType.cs" />
+    <Compile Remove="Data\S3FileClient.cs" />
+    <Compile Remove="Data\TicketEvent.cs" />
+    <Compile Remove="Data\TransmitMethod.cs" />
+    <Compile Remove="Data\TransmitterType.cs" />
+    <Compile Remove="Fee\CryptoFeeLookupSettings.cs" />
+    <Compile Remove="Fee\FeePayerType.cs" />
+    <Compile Remove="Fee\FeeTypeItem.cs" />
+    <Compile Remove="Personalization\ContactLayout.cs" />
+    <Compile Remove="Personalization\ContentBlockLayout.cs" />
+    <Compile Remove="Personalization\Personalization.cs" />
+    <Compile Remove="Personalization\PersonalizationType.cs" />
+    <Compile Remove="Personalization\TeamPersonalization.cs" />
+    <Compile Remove="Referral\ReferralAttributionMapper.cs" />
+    <Compile Remove="Request\GetOrganizationOviewRequest.cs" />
+    <Compile Remove="Request\GetUserOverviewRequest.cs" />
+    <Compile Remove="Request\RunSqlRequest.cs" />
+    <Compile Remove="Response\GetOrganizationOverviewResponse.cs" />
+    <Compile Remove="Response\GetUserOverviewResponse.cs" />
+    <Compile Remove="ScheduleTask\ScheduleTaskTypes.cs" />
+    <Compile Remove="Settings\CryptoCurrencySettings.cs" />
+    <Compile Remove="Settings\CryptoExchangeLookups.cs" />
+    <Compile Remove="SubscriptionOperation.cs" />
+    <Compile Remove="Table\ACHProcessorDb.cs" />
+    <Compile Remove="Table\AtTheTableDb.cs" />
+    <Compile Remove="Table\BankAccountDb.cs" />
+    <Compile Remove="Table\BillDb.cs" />
+    <Compile Remove="Table\CacheDataDb.cs" />
+    <Compile Remove="Table\CardDb.cs" />
+    <Compile Remove="Table\CardProcessorDb.cs" />
+    <Compile Remove="Table\CashPocketDb.cs" />
+    <Compile Remove="Table\CoinPocketCacheDataDb.cs" />
+    <Compile Remove="Table\CoinPocketDb.cs" />
+    <Compile Remove="Table\CommunityCampaignDb.cs" />
+    <Compile Remove="Table\CRMFeature.cs" />
+    <Compile Remove="Table\CryptoWalletDb.cs" />
+    <Compile Remove="Table\DonationDb.cs" />
+    <Compile Remove="Table\EventFundDb.cs" />
+    <Compile Remove="Table\FeeChangeLogDb.cs" />
+    <Compile Remove="Table\FeeJournalDb.cs" />
+    <Compile Remove="Table\FeesChangeLogDb.cs" />
+    <Compile Remove="Table\FeesDb.cs" />
+    <Compile Remove="Table\FeesJournalDb.cs" />
+    <Compile Remove="Table\FeesTableChangeLogDb.cs" />
+    <Compile Remove="Table\FeesTableDb.cs" />
+    <Compile Remove="Table\FeeTableChangeLogDb.cs" />
+    <Compile Remove="Table\FeeTableDb.cs" />
+    <Compile Remove="Table\FreeTrialDb.cs" />
+    <Compile Remove="Table\FundingProjectDb.cs" />
+    <Compile Remove="Table\FundTransferDb.cs" />
+    <Compile Remove="Table\GiftCardDb.cs" />
+    <Compile Remove="Table\GiftCardJournalDb.cs" />
+    <Compile Remove="Table\GiftCardProgramDb.cs" />
+    <Compile Remove="Table\GiftCardPurchaseDb.cs" />
+    <Compile Remove="Table\InvestmentDb.cs" />
+    <Compile Remove="Table\InvestmentJournalDb.cs" />
+    <Compile Remove="Table\LoyaltyDb.cs" />
+    <Compile Remove="Table\LoyaltyOfferDb.cs" />
+    <Compile Remove="Table\LoyaltyOfferJournalDb.cs" />
+    <Compile Remove="Table\LoyaltyOfferProgramDb.cs" />
+    <Compile Remove="Table\MyFavoriteDb.cs" />
+    <Compile Remove="Table\OnlineRetailDb.cs" />
+    <Compile Remove="Table\PersonalizationDb.cs" />
+    <Compile Remove="Table\POSDb.cs" />
+    <Compile Remove="Table\ProcessorFeeChangeLogDb.cs" />
+    <Compile Remove="Table\ProcessorFeesChangeLogDb.cs" />
+    <Compile Remove="Table\ProcessorFeesTableDb.cs" />
+    <Compile Remove="Table\ProcessorFeeTableDb.cs" />
+    <Compile Remove="Table\ReceiptDb.cs" />
+    <Compile Remove="Table\ReceiptRequestDb.cs" />
+    <Compile Remove="Table\ReferralDb.cs" />
+    <Compile Remove="Table\ReferralReferrPolicyDb.cs" />
+    <Compile Remove="Table\ReloadableCardDb.cs" />
+    <Compile Remove="Table\ReloadableCardProgramDb.cs" />
+    <Compile Remove="Table\ReloadableCardPurchaseDb.cs" />
+    <Compile Remove="Table\ReloadableJournalDb.cs" />
+    <Compile Remove="Table\RunningTotalDb.cs" />
+    <Compile Remove="Table\RunningTotalFeeRevenueDb.cs" />
+    <Compile Remove="Table\RunningTotalFeesDb.cs" />
+    <Compile Remove="Table\ScanSignInDb.cs" />
+    <Compile Remove="Table\ScheduleRiderDb.cs" />
+    <Compile Remove="Table\ScheduleTaskDb.cs" />
+    <Compile Remove="Table\SocialAccountDb.cs" />
+    <Compile Remove="Table\TicketEventDb.cs" />
+    <Compile Remove="Table\UserOverviewDb.cs" />
+    <Compile Remove="Transportation\ScheduleRider.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Amazon.Lambda.Core" Version="2.8.0" />
+    <PackageReference Include="AWSSDK.Core" Version="4.0.3.11" />
+    <PackageReference Include="AWSSDK.KeyManagementService" Version="4.0.8.7" />
+    <PackageReference Include="AWSSDK.Lambda" Version="4.0.12.5" />
+    <PackageReference Include="AWSSDK.SecurityToken" Version="4.0.5.8" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="RockLib.Encryption" Version="3.1.0" />
+    <PackageReference Include="ServiceStack.Aws" Version="10.0.6" />
+    <PackageReference Include="ServiceStack.Aws.Core" Version="8.10.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CommunicationModel\CommunicationModel.csproj" />
+    <ProjectReference Include="..\UtilityModel\UtilityModel.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="AI\Journey\Update\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Data/EmailPersonalizeDefaults.json" LogicalName="EmailPersonalizeDefaults.json" />
+  </ItemGroup>
+</Project>

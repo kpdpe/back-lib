@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>ScanPay.Ticket.Model</AssemblyName>
+    <RootNamespace>ScanPay.Ticket.Model</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Request\CreateTicketEventRequest.cs" />
+    <Compile Remove="Request\GetTicketEventRequest.cs" />
+    <Compile Remove="Request\GetTicketEventsRequest.cs" />
+    <Compile Remove="Request\RemoveTicketEventRequest.cs" />
+    <Compile Remove="Request\UpdateTicketEventRequest.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AccountModel\AccountModel.csproj" />
+    <ProjectReference Include="..\DataModel\DataModel.csproj" />
+    <ProjectReference Include="..\EventModel\EventModel.csproj" />
+    <ProjectReference Include="..\OrganizationModel\OrganizationModel.csproj" />
+    <ProjectReference Include="..\UtilityModel\UtilityModel.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,22 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+
+# ReSharper
+_ReSharper.*/
+*.dtbcache
+
+# Build artifacts
+**/bin/
+**/obj/
+**/packages/
+
+# Misc
+*.bin
+db.lock
+storage.ide
+storage.ide-shm
+storage.ide-wal
+
+/DataStoreModel/DataStoreOperation.cs

@@ -1,0 +1,33 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>ScanPay.Wallet.Model</RootNamespace>
+    <AssemblyName>ScanPay.Wallet.Model</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="CashPocket.cs" />
+    <Compile Remove="Request\CurrencyExchangeRequest.cs" />
+    <Compile Remove="Request\RemoveCashRequest.cs" />
+    <Compile Remove="Response\CurrencyExchangeResponse.cs" />
+    <Compile Remove="WalletOperation - Copy.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AWSSDK.SecurityToken" Version="4.0.5.8" />
+    <PackageReference Include="ServiceStack.Aws" Version="10.0.6" />
+    <PackageReference Include="ServiceStack.Aws.Core" Version="8.10.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ProcessorModel\ProcessorModel.csproj" />
+    <ProjectReference Include="..\QueueModel\QueueModel.csproj" />
+    <ProjectReference Include="..\UtilityModel\UtilityModel.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Response\" />
+  </ItemGroup>
+
+</Project>

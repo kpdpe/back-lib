@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>ScanPay.SponsorshipPackage.Model</AssemblyName>
+    <RootNamespace>ScanPay.SponsorshipPackage.Model</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+	  <ProjectReference Include="..\DataModel\DataModel.csproj" />
+	  <ProjectReference Include="..\EventModel\EventModel.csproj" />
+	  <ProjectReference Include="..\UtilityModel\UtilityModel.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Response\" />
+  </ItemGroup>
+
+</Project>

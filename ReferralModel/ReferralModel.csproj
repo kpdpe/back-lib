@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>ScanPay.Referral.Model</AssemblyName>
+    <RootNamespace>ScanPay.Referral.Model</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="ReferralLookupService.cs" />
+    <Compile Remove="ReferralMigrationService.cs" />
+    <Compile Remove="ReferralService.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DataModel\DataModel.csproj" />
+    <ProjectReference Include="..\JournalModel\JournalModel.csproj" />
+    <ProjectReference Include="..\ProcessorModel\ProcessorModel.csproj" />
+    <ProjectReference Include="..\UtilityModel\UtilityModel.csproj" />
+  </ItemGroup>
+
+</Project>

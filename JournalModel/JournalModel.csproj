@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>ScanPay.Journal.Model</RootNamespace>
+    <AssemblyName>ScanPay.Journal.Model</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="InvestmentJournalEntry.cs" />
+    <Compile Remove="Request\DepositRequest.cs" />
+    <Compile Remove="Request\GetInvestmentJournalByID.cs" />
+    <Compile Remove="Request\RecordInvestmentRequest.cs" />
+    <Compile Remove="Request\SendRequest.cs" />
+    <Compile Remove="Request\WithdrawRequest.cs" />
+    <Compile Remove="Response\DepositResponse.cs" />
+    <Compile Remove="Response\SendResponse.cs" />
+    <Compile Remove="Response\WithdrawResponse.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DataModel\DataModel.csproj" />
+    <ProjectReference Include="..\UtilityModel\UtilityModel.csproj" />
+  </ItemGroup>
+
+</Project>

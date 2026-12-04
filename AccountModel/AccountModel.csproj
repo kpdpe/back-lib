@@ -1,0 +1,48 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>ScanPay.Account.Model</RootNamespace>
+    <AssemblyName>ScanPay.Account.Model</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="AccountInfo.cs" />
+    <Compile Remove="AccountSummary.cs" />
+    <Compile Remove="FriendsSettings.cs" />
+    <Compile Remove="FundRequest.cs" />
+    <Compile Remove="LocationInfo.cs" />
+    <Compile Remove="Preference.cs" />
+    <Compile Remove="PrivacySettings.cs" />
+    <Compile Remove="ReferralOperation.cs" />
+    <Compile Remove="Request\CompleteCreateOrganizationRequest.cs" />
+    <Compile Remove="Request\CreateOrganizationRequest.cs" />
+    <Compile Remove="Request\GetChatTokenRequest.cs" />
+    <Compile Remove="Request\GetFundRequest.cs" />
+    <Compile Remove="Request\GetPrivacySettingsRequest.cs" />
+    <Compile Remove="Request\GetSocialAccountRequest.cs" />
+    <Compile Remove="Response\GetAccountResponse.cs" />
+    <Compile Remove="Response\GetActivitiesResponse.cs" />
+    <Compile Remove="Response\SyncMyContactsResponse.cs" />
+    <Compile Remove="ShareActivity.cs" />
+    <Compile Remove="SocialAccount.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Amazon.Extensions.CognitoAuthentication" Version="3.1.2" />
+    <PackageReference Include="AWSSDK.CognitoIdentityProvider" Version="4.0.4.11" />
+    <PackageReference Include="AWSSDK.Lambda" Version="4.0.12.5" />
+    <PackageReference Include="AWSSDK.SecurityToken" Version="4.0.5.8" />
+    <PackageReference Include="ServiceStack.Aws.Core" Version="8.10.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DataModel\DataModel.csproj" />
+    <ProjectReference Include="..\NotificationModel\NotificationModel.csproj" />
+    <ProjectReference Include="..\QRCodeModel\QRCodeModel.csproj" />
+    <ProjectReference Include="..\ReferralModel\ReferralModel.csproj" />
+    <ProjectReference Include="..\UtilityModel\UtilityModel.csproj" />
+    <ProjectReference Include="..\WalletModel\WalletModel.csproj" />
+  </ItemGroup>
+
+</Project>

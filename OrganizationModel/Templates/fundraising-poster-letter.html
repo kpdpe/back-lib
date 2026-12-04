@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Fundraising poster</title>
+<style>
+@page { size: letter; margin: .4in; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 12pt Arial, sans-serif; color: #10132d; background: white; }
+.page { width: 7.7in; height: 10.18in; display: grid; grid-template-rows: auto auto minmax(0, 1fr) auto; overflow: hidden; break-after: page; }
+.page:last-child { break-after: auto; }
+.page > * { flex-shrink: 0; }
+.header { display: flex; align-items: center; gap: 15px; margin-bottom: 20px; }
+.org-logo { width: 76px; height: 64px; object-fit: contain; }
+.organization { font-size: 20pt; font-weight: 800; overflow-wrap: anywhere; }
+.badge { font-size: 9pt; letter-spacing: 1.2px; color: #7014ce; font-weight: bold; margin-top: 6px; }
+.hero { display: flex; gap: 20px; align-items: center; margin-bottom: 18px; }
+.hero-copy { flex: 1; min-width: 0; }
+h1 { font-size: 36pt; line-height: 1.03; color: #7014ce; margin: 0 0 14px; overflow-wrap: anywhere; }
+h1::after { content: ''; display: block; height: 4px; width: 65%; background: #78b645; margin: 12px auto 0 0; }
+.tagline { font-size: 15pt; line-height: 1.22; white-space: pre-line; margin: 0; }
+.tagline:empty { display: none; }
+.hero-image { width: 47%; height: 2.8in; object-fit: contain; border-radius: 12px; }
+.story { flex: 1 1 0; min-height: 0; overflow: hidden; display: flow-root; }
+h2 { color: #7014ce; font-size: 10pt; letter-spacing: 1px; margin: 0 0 8px; }
+h2::before { content: ''; display: inline-block; width: 26px; height: 3px; background: #78b645; margin: 0 9px 3px 0; }
+.description { white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12pt; line-height: 1.3; }
+.continued { font-size: 9pt; margin-top: 6px; }
+.footer { margin-top: 0; padding-top: 15px; }
+.donate { display: flex; align-items: center; gap: 25px; background: #f7f3fc; border-radius: 7px; padding: 10px; }
+.qr { width: 1.55in; height: 1.55in; padding: 5px; background: white; object-fit: contain; image-rendering: pixelated; }
+.donate-copy { flex: 1; min-width: 0; }
+.donate-copy b { color: #7014ce; font-size: 9pt; letter-spacing: 1.2px; }
+.donate-copy strong { display: block; font-size: 31pt; margin: 6px 0; }
+.url { font-size: 10pt; overflow-wrap: anywhere; }
+.trust { display: flex; gap: 20px; align-items: center; margin-top: 12px; }
+.legal { flex: 1; font-size: 9pt; overflow-wrap: anywhere; }
+.legal h2 { font-size: 9pt; letter-spacing: 0; }
+.brand { width: 2in; height: .5in; object-fit: contain; }
+.rule { height: 3px; background: #78b645; margin-top: 10px; }
+</style></head><body>
+<article class="page">
+<header class="header">{{organization_logo}}<div><div class="organization">{{organization}}</div><div class="badge">{{badge}}</div></div></header>
+<section class="hero"><div class="hero-copy"><h1>{{title}}</h1><p class="tagline">{{tagline}}</p></div>{{hero}}</section>
+<section class="story"><h2>{{section}}</h2><div class="description">{{description}}</div></section>
+<footer class="footer"><section class="donate"><img class="qr" src="{{qr}}" alt="Donation QR code"><div class="donate-copy"><b>{{cta}}</b><strong>Scan to Give</strong><div class="url">{{url}}</div></div></section><section class="trust"><div class="legal"><h2>ORGANIZATION INFORMATION</h2>{{legal}}</div><img class="brand" src="{{brand}}" alt="GiveAnywhere"></section><div class="rule"></div></footer>
+</article>
+<script>
+// Fit the excerpt to the single-page space, preserving the full saved description.
+function fitPoster() {
+ const page = document.querySelector('.page');
+ const headline = page.querySelector('h1');
+ for (let size = 36; headline.getBoundingClientRect().height > 145 && size >= 20; size--) headline.style.fontSize = size + 'pt';
+ const story = page.querySelector('.story');
+ const description = story.querySelector('.description');
+ const source = description.dataset.fullText || description.textContent;
+ description.dataset.fullText = source;
+ description.textContent = source;
+ function fits() { return description.getBoundingClientRect().bottom <= story.getBoundingClientRect().bottom - 2; }
+ if (fits()) return;
+ let low = 0, high = source.length;
+ while (low < high) {
+  const mid = Math.ceil((low + high) / 2);
+  description.textContent = source.slice(0, mid).trimEnd() + '…';
+  if (fits()) low = mid; else high = mid - 1;
+ }
+ const boundary = source.lastIndexOf(' ', low);
+ description.textContent = source.slice(0, boundary > 0 ? boundary : low).trimEnd() + '…';
+}
+fitPoster();
+window.addEventListener('load', fitPoster);
+window.addEventListener('beforeprint', fitPoster);
+</script></body></html>
+
+

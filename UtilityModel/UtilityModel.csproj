@@ -1,0 +1,41 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>ScanPay.Utility.Model</RootNamespace>
+    <AssemblyName>ScanPay.Utility.Model</AssemblyName>
+	  <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="AWS\Lambda\BaseLambdaClient.cs" />
+    <Compile Remove="Encryption.cs" />
+    <Compile Remove="EnvironmentVariables.cs" />
+    <Compile Remove="Request\GetQRCodeRequest.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Amazon.Lambda.APIGatewayEvents" Version="2.7.3" />
+    <PackageReference Include="Amazon.Lambda.Core" Version="2.8.0" />
+    <PackageReference Include="AWSSDK.CognitoIdentityProvider" Version="4.0.4.11" />
+    <PackageReference Include="AWSSDK.Core" Version="4.0.3.11" />
+    <PackageReference Include="AWSSDK.KeyManagementService" Version="4.0.8.7" />
+    <PackageReference Include="AWSSDK.Lambda" Version="4.0.12.5" />
+    <PackageReference Include="AWSSDK.SecurityToken" Version="4.0.5.8" />
+    <PackageReference Include="AWSSDK.StepFunctions" Version="4.0.2.8" />
+    <PackageReference Include="Geocoding.Core" Version="4.0.1" />
+    <PackageReference Include="Geocoding.Google" Version="4.0.1" />
+    <PackageReference Include="Geocoding.MapQuest" Version="4.0.1" />
+    <PackageReference Include="GeoTimeZone" Version="6.1.0" />
+    <PackageReference Include="libphonenumber-csharp" Version="9.0.39" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="NodaTime" Version="3.3.0" />
+    <PackageReference Include="RestSharp" Version="113.1.0" />
+    <PackageReference Include="ServiceStack.Aws" Version="10.0.6" />
+    <PackageReference Include="ServiceStack.Aws.Core" Version="8.10.0" />
+    <PackageReference Include="TimeZoneConverter" Version="7.2.0" />
+	  <PackageReference Include="AWSSDK.EventBridge" Version="4.0.5.14" />
+	  <PackageReference Include="EnyimMemcachedCore" Version="3.4.7" />
+  </ItemGroup>
+
+</Project>

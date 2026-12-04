@@ -1,0 +1,5699 @@
+[
+  {
+    "id": "EVT-01",
+    "name": "Elegant Gala Invitation",
+    "category": "event-invitation",
+    "style": "Elegant and Formal",
+    "description": "A formal invitation with a generous title, event details and a sponsorship invitation.",
+    "subject": "An invitation to an evening of possibility",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A formal invitation with a generous title, event details and a sponsorship invitation.",
+      "blocks": [
+        {
+          "id": "design_11",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_1",
+          "type": "text",
+          "text": "YOU ARE CORDIALLY INVITED",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "EVT-01_hero",
+          "type": "event-image",
+          "text": "",
+          "url": "",
+          "alt": "The setting for our gathering",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 0,
+          "fontSize": 16,
+          "width": 600,
+          "resourceType": "event",
+          "resourceId": ""
+        },
+        {
+          "id": "design_2",
+          "type": "heading",
+          "text": "An evening.\nA shared purpose.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#F7F2E9",
+          "align": "center",
+          "padding": 40,
+          "fontSize": 44,
+          "weight": 700,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_3",
+          "type": "event-details",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#F7F2E9",
+          "align": "left",
+          "padding": 24,
+          "fontSize": 16,
+          "resourceType": "event",
+          "resourceId": ""
+        },
+        {
+          "id": "design_4",
+          "type": "text",
+          "text": "Good company. Meaningful conversation. A cause worth gathering for.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#F7F2E9",
+          "align": "center",
+          "padding": 32,
+          "fontSize": 24,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_5",
+          "type": "text",
+          "text": "Join us for an evening celebrating the people and possibilities at the heart of our mission. Come ready to connect, hear about the work ahead, and help shape what comes next.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_6",
+          "type": "event-registration",
+          "text": "Explore tickets",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "event",
+          "resourceId": "",
+          "showDate": false,
+          "showLocation": false
+        },
+        {
+          "id": "design_7",
+          "type": "divider",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#CDD8D6",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 16,
+          "fontSize": 16
+        },
+        {
+          "id": "design_8",
+          "type": "heading",
+          "text": "Make your presence go further",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 22,
+          "weight": 700,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_9",
+          "type": "text",
+          "text": "Interested in supporting the evening as a partner? Contact our team to discuss sponsorship opportunities and find the right way to participate.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_10",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_12",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "EVT-02",
+    "name": "Community Event Invitation",
+    "category": "event-invitation",
+    "style": "Friendly and Community-Oriented",
+    "description": "A welcoming invitation with paired sections for connection and participation.",
+    "subject": "There is a place for you here",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A welcoming invitation with paired sections for connection and participation.",
+      "blocks": [
+        {
+          "id": "design_23",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_13",
+          "type": "heading",
+          "text": "Let’s get together.",
+          "url": "",
+          "alt": "",
+          "color": "#FFFFFF",
+          "background": "#183C3B",
+          "align": "center",
+          "padding": 36,
+          "fontSize": 40,
+          "weight": 700
+        },
+        {
+          "id": "EVT-02_hero",
+          "type": "event-image",
+          "text": "",
+          "url": "",
+          "alt": "The setting for our gathering",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 0,
+          "fontSize": 16,
+          "width": 600,
+          "resourceType": "event",
+          "resourceId": ""
+        },
+        {
+          "id": "design_14",
+          "type": "text",
+          "text": "Bring your curiosity, meet your neighbors, and spend time with people who care about our community.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 20
+        },
+        {
+          "id": "design_19",
+          "type": "columns",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "columns": [
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_15",
+                  "type": "heading",
+                  "text": "Come as you are",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_16",
+                  "type": "text",
+                  "text": "Whether this is your first visit or you have been with us for years, we look forward to welcoming you.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_17",
+                  "type": "heading",
+                  "text": "Find your connection",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_18",
+                  "type": "text",
+                  "text": "Learn about our work, ask questions, and discover a way to get involved that feels right for you.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "design_20",
+          "type": "event-details",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#F7F2E9",
+          "align": "left",
+          "padding": 24,
+          "fontSize": 16,
+          "resourceType": "event",
+          "resourceId": ""
+        },
+        {
+          "id": "design_21",
+          "type": "event-registration",
+          "text": "Join the gathering",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "event",
+          "resourceId": "",
+          "showDate": false,
+          "showLocation": false
+        },
+        {
+          "id": "design_22",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_24",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "EVT-03",
+    "name": "Fundraising Dinner",
+    "category": "event-invitation",
+    "style": "Elegant and Formal",
+    "description": "An editorial dinner invitation with paired purpose and evening highlights.",
+    "subject": "A seat at the table. A part in the story.",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "An editorial dinner invitation with paired purpose and evening highlights.",
+      "blocks": [
+        {
+          "id": "design_38",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_25",
+          "type": "heading",
+          "text": "A seat at the table.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 44,
+          "weight": 700,
+          "font": "Georgia"
+        },
+        {
+          "id": "EVT-03_hero",
+          "type": "event-image",
+          "text": "",
+          "url": "",
+          "alt": "The setting for our gathering",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 0,
+          "fontSize": 16,
+          "width": 600,
+          "resourceType": "event",
+          "resourceId": ""
+        },
+        {
+          "id": "design_26",
+          "type": "divider",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#CDD8D6",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 16,
+          "fontSize": 16
+        },
+        {
+          "id": "design_32",
+          "type": "columns",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "columns": [
+            {
+              "width": 60,
+              "blocks": [
+                {
+                  "id": "design_27",
+                  "type": "text",
+                  "text": "THE PURPOSE",
+                  "url": "",
+                  "alt": "",
+                  "color": "#52636B",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 12,
+                  "weight": 700
+                },
+                {
+                  "id": "design_28",
+                  "type": "heading",
+                  "text": "Gather for something greater",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700,
+                  "font": "Georgia"
+                },
+                {
+                  "id": "design_29",
+                  "type": "text",
+                  "text": "Share a meal and a conversation about the work our community can make possible. Your participation helps keep that conversation moving forward.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "width": 40,
+              "blocks": [
+                {
+                  "id": "design_30",
+                  "type": "text",
+                  "text": "THE EVENING",
+                  "url": "",
+                  "alt": "",
+                  "color": "#52636B",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 12,
+                  "weight": 700
+                },
+                {
+                  "id": "design_31",
+                  "type": "text",
+                  "text": "A welcoming atmosphere.\nTime to connect with fellow supporters.\nAn introduction to our mission and the next chapter.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#F7F2E9",
+                  "align": "left",
+                  "padding": 28,
+                  "fontSize": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "design_33",
+          "type": "event-details",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#F7F2E9",
+          "align": "left",
+          "padding": 24,
+          "fontSize": 16,
+          "resourceType": "event",
+          "resourceId": ""
+        },
+        {
+          "id": "design_34",
+          "type": "event-registration",
+          "text": "Reserve your seat",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "event",
+          "resourceId": "",
+          "showDate": false,
+          "showLocation": false
+        },
+        {
+          "id": "design_35",
+          "type": "heading",
+          "text": "Partners make gatherings possible",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 22,
+          "weight": 700,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_36",
+          "type": "text",
+          "text": "Our team can help you explore ways to support the dinner, from bringing a group to becoming an event partner.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_37",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_39",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "EVT-04",
+    "name": "Workshop / Class Registration",
+    "category": "event-invitation",
+    "style": "Minimal and Clean",
+    "description": "A structured learning invitation with clear preparation and registration sections.",
+    "subject": "Make room to learn something new",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A structured learning invitation with clear preparation and registration sections.",
+      "blocks": [
+        {
+          "id": "design_53",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_40",
+          "type": "text",
+          "text": "LEARN • CONNECT • PARTICIPATE",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_41",
+          "type": "heading",
+          "text": "A little curiosity\ncan go a long way.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 36,
+          "weight": 700
+        },
+        {
+          "id": "design_42",
+          "type": "text",
+          "text": "Join a learning experience designed to help you explore a new perspective and put your questions into practice.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_47",
+          "type": "columns",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "columns": [
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_43",
+                  "type": "heading",
+                  "text": "01 / Explore",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_44",
+                  "type": "text",
+                  "text": "Get to know the topic through guided learning and conversation.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_45",
+                  "type": "heading",
+                  "text": "02 / Practice",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_46",
+                  "type": "text",
+                  "text": "Bring your questions and take the next step at your own pace.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "design_48",
+          "type": "divider",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#CDD8D6",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 16,
+          "fontSize": 16
+        },
+        {
+          "id": "design_49",
+          "type": "heading",
+          "text": "Before you arrive",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 22,
+          "weight": 700
+        },
+        {
+          "id": "design_50",
+          "type": "text",
+          "text": "Visit the registration page for the current instructor, schedule, location, accessibility information, and any materials to bring.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_51",
+          "type": "workshop-registration",
+          "text": "View workshop and register",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 16,
+          "resourceType": "class",
+          "resourceId": ""
+        },
+        {
+          "id": "design_52",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_54",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "EVT-05",
+    "name": "Event Reminder",
+    "category": "event-invitation",
+    "style": "Minimal and Clean",
+    "description": "A compact reminder that puts verified event details before the attendance action.",
+    "subject": "Your event details, all in one place",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A compact reminder that puts verified event details before the attendance action.",
+      "blocks": [
+        {
+          "id": "design_66",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_55",
+          "type": "text",
+          "text": "YOUR EVENT CHECKLIST",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_56",
+          "type": "heading",
+          "text": "Ready when you are.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 32,
+          "weight": 700
+        },
+        {
+          "id": "design_57",
+          "type": "event-details",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#F7F2E9",
+          "align": "left",
+          "padding": 24,
+          "fontSize": 16,
+          "resourceType": "event",
+          "resourceId": ""
+        },
+        {
+          "id": "design_58",
+          "type": "event-registration",
+          "text": "View event details",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "event",
+          "resourceId": "",
+          "showDate": false,
+          "showLocation": false
+        },
+        {
+          "id": "design_59",
+          "type": "divider",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#CDD8D6",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 16,
+          "fontSize": 16
+        },
+        {
+          "id": "design_64",
+          "type": "columns",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "columns": [
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_60",
+                  "type": "heading",
+                  "text": "Plan your visit",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_61",
+                  "type": "text",
+                  "text": "Check the event page for arrival instructions, directions, and the latest updates.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_62",
+                  "type": "heading",
+                  "text": "Need a hand?",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_63",
+                  "type": "text",
+                  "text": "Contact our team with accessibility questions or changes to your plans.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "design_65",
+          "type": "text",
+          "text": "We look forward to connecting with you.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_67",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "DON-01",
+    "name": "Classic Fundraising Appeal",
+    "category": "campaign-appeal",
+    "style": "Image-Led Storytelling",
+    "description": "An image-led appeal that connects a meaningful story to a clear giving action.",
+    "subject": "Help write the next chapter",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "An image-led appeal that connects a meaningful story to a clear giving action.",
+      "blocks": [
+        {
+          "id": "design_76",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_68",
+          "type": "campaign-image",
+          "text": "",
+          "url": "",
+          "alt": "A view of the work your support makes possible",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": "",
+          "width": 600
+        },
+        {
+          "id": "design_69",
+          "type": "heading",
+          "text": "The next chapter\nstarts with us.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 36,
+          "weight": 700
+        },
+        {
+          "id": "design_70",
+          "type": "text",
+          "text": "Hello {{contact.first_name | default:\"Friend\"}},",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_71",
+          "type": "text",
+          "text": "Progress begins when people choose to care. A conversation, a shared resource, a helping hand—each can open a door to something better.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_72",
+          "type": "campaign-summary",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_73",
+          "type": "text",
+          "text": "Your generosity is a way to say: this work matters.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#F7F2E9",
+          "align": "center",
+          "padding": 32,
+          "fontSize": 24,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_74",
+          "type": "donation-cta",
+          "text": "Donate now",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_75",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_77",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "DON-02",
+    "name": "Urgent Donation Appeal",
+    "category": "campaign-appeal",
+    "style": "Bold Fundraising",
+    "description": "A high-contrast appeal with live campaign context and no invented urgency.",
+    "subject": "Stand with our community",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A high-contrast appeal with live campaign context and no invented urgency.",
+      "blocks": [
+        {
+          "id": "design_89",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_78",
+          "type": "heading",
+          "text": "When we act together,\nwe can do more.",
+          "url": "",
+          "alt": "",
+          "color": "#FFFFFF",
+          "background": "#183C3B",
+          "align": "center",
+          "padding": 36,
+          "fontSize": 40,
+          "weight": 700
+        },
+        {
+          "id": "design_79",
+          "type": "campaign-summary",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 32,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_80",
+          "type": "donation-cta",
+          "text": "Make a contribution",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_85",
+          "type": "columns",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "columns": [
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_81",
+                  "type": "heading",
+                  "text": "Meet the need",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_82",
+                  "type": "text",
+                  "text": "Explore the campaign to understand the current need and how contributions will be used.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_83",
+                  "type": "heading",
+                  "text": "Choose your part",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_84",
+                  "type": "text",
+                  "text": "Give an amount that works for you. Sharing the campaign can help others discover the work, too.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "design_86",
+          "type": "divider",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#CDD8D6",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 16,
+          "fontSize": 16
+        },
+        {
+          "id": "design_87",
+          "type": "text",
+          "text": "For current timing and campaign updates, please visit the campaign page.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 14
+        },
+        {
+          "id": "design_88",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_90",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "DON-03",
+    "name": "Giving Tuesday",
+    "category": "campaign-appeal",
+    "style": "Bold Fundraising",
+    "description": "An energetic giving-day composition with three ways to participate.",
+    "subject": "This Giving Tuesday, turn care into action",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "An energetic giving-day composition with three ways to participate.",
+      "blocks": [
+        {
+          "id": "design_104",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_91",
+          "type": "text",
+          "text": "A DAY FOR GENEROSITY",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_92",
+          "type": "heading",
+          "text": "Give a little.\nStart something.",
+          "url": "",
+          "alt": "",
+          "color": "#FFFFFF",
+          "background": "#183C3B",
+          "align": "center",
+          "padding": 36,
+          "fontSize": 40,
+          "weight": 700
+        },
+        {
+          "id": "design_93",
+          "type": "heading",
+          "text": "Giving Tuesday",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 28,
+          "fontSize": 30,
+          "weight": 700
+        },
+        {
+          "id": "design_94",
+          "type": "text",
+          "text": "A day of giving is a reminder of what we can do together. Join us in turning shared care into meaningful support.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_99",
+          "type": "columns",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "columns": [
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_95",
+                  "type": "heading",
+                  "text": "Give",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_96",
+                  "type": "text",
+                  "text": "Choose a contribution that fits your life.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_97",
+                  "type": "heading",
+                  "text": "Share",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_98",
+                  "type": "text",
+                  "text": "Invite someone you know to learn about the mission.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "design_100",
+          "type": "heading",
+          "text": "Stay connected",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 22,
+          "weight": 700
+        },
+        {
+          "id": "design_101",
+          "type": "text",
+          "text": "Follow the campaign and see how the work develops beyond a single day.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_102",
+          "type": "donation-cta",
+          "text": "Take part in Giving Tuesday",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_103",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_105",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "DON-04",
+    "name": "Year-End Giving Appeal",
+    "category": "campaign-appeal",
+    "style": "Elegant and Formal",
+    "description": "A warm seasonal letter that pairs appreciation with the work still ahead.",
+    "subject": "Close the year with possibility",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A warm seasonal letter that pairs appreciation with the work still ahead.",
+      "blocks": [
+        {
+          "id": "design_115",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_106",
+          "type": "text",
+          "text": "A SEASON OF REFLECTION",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_107",
+          "type": "text",
+          "text": "What we carry forward\nis what we build together.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#F7F2E9",
+          "align": "center",
+          "padding": 32,
+          "fontSize": 24,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_108",
+          "type": "text",
+          "text": "Hello {{contact.first_name | default:\"Friend\"}},",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_109",
+          "type": "text",
+          "text": "As the year draws to a close, we are grateful for the people who make time for our mission. Your care keeps us focused on the possibilities ahead.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_110",
+          "type": "campaign-summary",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#F7F2E9",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_111",
+          "type": "heading",
+          "text": "Looking toward a new chapter",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 22,
+          "weight": 700,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_112",
+          "type": "text",
+          "text": "If giving is part of your year-end plans, we invite you to consider supporting our work. Every contribution is a choice to invest in a shared future.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_113",
+          "type": "donation-cta",
+          "text": "Make a year-end gift",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_114",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_116",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "DON-05",
+    "name": "Monthly Giving Program",
+    "category": "campaign-appeal",
+    "style": "Friendly and Community-Oriented",
+    "description": "A recurring-support invitation built around steady connection and flexible participation.",
+    "subject": "Small acts of care. A lasting commitment.",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A recurring-support invitation built around steady connection and flexible participation.",
+      "blocks": [
+        {
+          "id": "design_128",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_117",
+          "type": "heading",
+          "text": "Be part of the everyday.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#EFF4F3",
+          "align": "center",
+          "padding": 28,
+          "fontSize": 36,
+          "weight": 700
+        },
+        {
+          "id": "design_118",
+          "type": "text",
+          "text": "Consistent care helps a mission keep moving. Monthly giving is one way to make support part of your routine.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_123",
+          "type": "columns",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "columns": [
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_119",
+                  "type": "heading",
+                  "text": "A rhythm that fits",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_120",
+                  "type": "text",
+                  "text": "Choose an amount that is comfortable for you. Check the giving page for available recurring options.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_121",
+                  "type": "heading",
+                  "text": "A connection that lasts",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_122",
+                  "type": "text",
+                  "text": "Stay connected to the work and the people who share your commitment.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "design_124",
+          "type": "text",
+          "text": "Generosity does not have to be a grand gesture.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#F7F2E9",
+          "align": "center",
+          "padding": 32,
+          "fontSize": 24,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_125",
+          "type": "donation-cta",
+          "text": "Explore monthly support",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_126",
+          "type": "text",
+          "text": "Recurring options and payment terms are shown on the giving page.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 12
+        },
+        {
+          "id": "design_127",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_129",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "DON-06",
+    "name": "Matching Gift Campaign",
+    "category": "campaign-appeal",
+    "style": "Minimal and Clean",
+    "description": "A clear matching-gift explainer that asks supporters to verify eligibility and terms.",
+    "subject": "Could your gift go further?",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A clear matching-gift explainer that asks supporters to verify eligibility and terms.",
+      "blocks": [
+        {
+          "id": "design_141",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_130",
+          "type": "heading",
+          "text": "One gift.\nMore possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 36,
+          "weight": 700
+        },
+        {
+          "id": "design_131",
+          "type": "text",
+          "text": "Some employers and giving programs match eligible charitable contributions. If a match is available to you, your gift may go further.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_136",
+          "type": "columns",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "columns": [
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_132",
+                  "type": "heading",
+                  "text": "1 / Check",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_133",
+                  "type": "text",
+                  "text": "Ask your employer or matching program about eligible organizations and current terms.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_134",
+                  "type": "heading",
+                  "text": "2 / Request",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_135",
+                  "type": "text",
+                  "text": "Follow the program’s instructions to request a match. Keep your donation confirmation handy.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "design_137",
+          "type": "campaign-summary",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#EFF4F3",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_138",
+          "type": "donation-cta",
+          "text": "Give and explore a match",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_139",
+          "type": "text",
+          "text": "A match is not guaranteed. Eligibility, amounts, and deadlines are set by the matching program.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 14
+        },
+        {
+          "id": "design_140",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_142",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "CAM-01",
+    "name": "Fundraising Progress",
+    "category": "general-outreach",
+    "style": "Bold Fundraising",
+    "description": "A campaign dashboard combining a hero image, live totals and a progress bar.",
+    "subject": "See where we are—and what comes next",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A campaign dashboard combining a hero image, live totals and a progress bar.",
+      "blocks": [
+        {
+          "id": "design_151",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_143",
+          "type": "campaign-image",
+          "text": "",
+          "url": "",
+          "alt": "A view of the work your support makes possible",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": "",
+          "width": 600
+        },
+        {
+          "id": "design_144",
+          "type": "text",
+          "text": "CAMPAIGN FIELD NOTES",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_145",
+          "type": "heading",
+          "text": "Every step moves us forward.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 36,
+          "weight": 700
+        },
+        {
+          "id": "design_146",
+          "type": "campaign-progress",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#EFF4F3",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_147",
+          "type": "text",
+          "text": "Thank you for being part of this effort. Here is a current view of the campaign and the work your support helps make possible.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_148",
+          "type": "campaign-summary",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_149",
+          "type": "donation-cta",
+          "text": "Support the campaign",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_150",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_152",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "CAM-02",
+    "name": "Campaign Milestone",
+    "category": "general-outreach",
+    "style": "Friendly and Community-Oriented",
+    "description": "A celebratory progress note with a prominent live milestone panel.",
+    "subject": "A moment to recognize our community",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A celebratory progress note with a prominent live milestone panel.",
+      "blocks": [
+        {
+          "id": "design_164",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_153",
+          "type": "heading",
+          "text": "Look what care\ncan set in motion.",
+          "url": "",
+          "alt": "",
+          "color": "#FFFFFF",
+          "background": "#183C3B",
+          "align": "center",
+          "padding": 36,
+          "fontSize": 40,
+          "weight": 700
+        },
+        {
+          "id": "design_154",
+          "type": "text",
+          "text": "Hello {{contact.first_name | default:\"Friend\"}},",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_155",
+          "type": "text",
+          "text": "Behind every step forward are people who choose to show up. We want to pause and recognize that commitment.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_156",
+          "type": "campaign-progress",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#EFF4F3",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_161",
+          "type": "columns",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "columns": [
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_157",
+                  "type": "heading",
+                  "text": "The journey so far",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_158",
+                  "type": "text",
+                  "text": "The campaign page brings together the latest progress and updates from our team.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_159",
+                  "type": "heading",
+                  "text": "The next step",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_160",
+                  "type": "text",
+                  "text": "Help us keep the conversation going by sharing the campaign with someone who may want to participate.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "design_162",
+          "type": "donation-cta",
+          "text": "Follow the next chapter",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_163",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_165",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "CAM-03",
+    "name": "Impact Story",
+    "category": "general-outreach",
+    "style": "Image-Led Storytelling",
+    "description": "A long-form story with a full-width image, pull quote and supporting detail.",
+    "subject": "The people behind the purpose",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A long-form story with a full-width image, pull quote and supporting detail.",
+      "blocks": [
+        {
+          "id": "design_174",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_166",
+          "type": "text",
+          "text": "A CLOSER LOOK",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_167",
+          "type": "campaign-image",
+          "text": "",
+          "url": "",
+          "alt": "A view of the work your support makes possible",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": "",
+          "width": 600
+        },
+        {
+          "id": "design_168",
+          "type": "heading",
+          "text": "Behind the mission,\nthere are people.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 40,
+          "weight": 700,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_169",
+          "type": "campaign-summary",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_170",
+          "type": "text",
+          "text": "A stronger community begins with making space for one another.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#F7F2E9",
+          "align": "center",
+          "padding": 32,
+          "fontSize": 24,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_171",
+          "type": "text",
+          "text": "Our work is about more than a single moment. It is about listening, building relationships, and keeping possibility within reach.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_172",
+          "type": "donation-cta",
+          "text": "Continue supporting",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_173",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_175",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "CAM-04",
+    "name": "Final Campaign Push",
+    "category": "general-outreach",
+    "style": "Bold Fundraising",
+    "description": "A focused campaign appeal directing supporters to verified timing and live progress.",
+    "subject": "Help move this campaign forward",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A focused campaign appeal directing supporters to verified timing and live progress.",
+      "blocks": [
+        {
+          "id": "design_185",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_176",
+          "type": "text",
+          "text": "THE NEXT STEP IS OURS",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_177",
+          "type": "heading",
+          "text": "Let’s keep\nthe momentum going.",
+          "url": "",
+          "alt": "",
+          "color": "#FFFFFF",
+          "background": "#183C3B",
+          "align": "center",
+          "padding": 36,
+          "fontSize": 40,
+          "weight": 700
+        },
+        {
+          "id": "CAM_04_deadline",
+          "type": "campaign-deadline",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#F7F2E9",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 20,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_178",
+          "type": "campaign-progress",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#EFF4F3",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_179",
+          "type": "campaign-summary",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_180",
+          "type": "text",
+          "text": "If you have been considering a contribution, visit the campaign page to see its current status and closing details.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_181",
+          "type": "donation-cta",
+          "text": "View campaign and give",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_182",
+          "type": "divider",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#CDD8D6",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 16,
+          "fontSize": 16
+        },
+        {
+          "id": "design_183",
+          "type": "text",
+          "text": "Please check the campaign page for the verified deadline and whether contributions are still open.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 14
+        },
+        {
+          "id": "design_184",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_186",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "CAM-05",
+    "name": "Campaign Completion",
+    "category": "general-outreach",
+    "style": "Editorial and Magazine",
+    "description": "A reflective campaign wrap-up with results and a dedicated next-chapter section.",
+    "subject": "With gratitude for this chapter",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A reflective campaign wrap-up with results and a dedicated next-chapter section.",
+      "blocks": [
+        {
+          "id": "design_201",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_187",
+          "type": "text",
+          "text": "CAMPAIGN REFLECTIONS",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_188",
+          "type": "heading",
+          "text": "A chapter worth\nlooking back on.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 36,
+          "weight": 700,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_189",
+          "type": "divider",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#CDD8D6",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 16,
+          "fontSize": 16
+        },
+        {
+          "id": "design_190",
+          "type": "campaign-progress",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#EFF4F3",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_191",
+          "type": "text",
+          "text": "Hello {{contact.first_name | default:\"Friend\"}},",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_192",
+          "type": "text",
+          "text": "Thank you for the attention, encouragement, and generosity you have brought to this campaign. We are grateful to have you alongside us.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_193",
+          "type": "campaign-summary",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_198",
+          "type": "columns",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "columns": [
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_194",
+                  "type": "heading",
+                  "text": "What we take forward",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_195",
+                  "type": "text",
+                  "text": "The relationships built through this work matter beyond a single campaign.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_196",
+                  "type": "heading",
+                  "text": "Stay part of the story",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_197",
+                  "type": "text",
+                  "text": "Keep in touch with our team for the next update and opportunities to participate.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "design_199",
+          "type": "button",
+          "text": "Stay connected",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 16,
+          "callToAction": {
+            "name": "Stay connected",
+            "description": "Discover the work and ways to participate.",
+            "action_label": "Stay connected",
+            "action_url": "[LEARN_MORE_URL]",
+            "action_id": "",
+            "trackable": false
+          }
+        },
+        {
+          "id": "design_200",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_202",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "THX-01",
+    "name": "Donation Thank You",
+    "category": "donation-thank-you",
+    "style": "Minimal and Clean",
+    "description": "A personal appreciation letter with a clear, conditional receipt reference.",
+    "subject": "Thank you for your generosity",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A personal appreciation letter with a clear, conditional receipt reference.",
+      "blocks": [
+        {
+          "id": "design_210",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_203",
+          "type": "heading",
+          "text": "Your kindness matters.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 40,
+          "weight": 700
+        },
+        {
+          "id": "design_204",
+          "type": "text",
+          "text": "Hello {{contact.first_name | default:\"Friend\"}},",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_205",
+          "type": "text",
+          "text": "Thank you for choosing to support our mission. We appreciate the trust behind your generosity and the care you bring to our community.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_206",
+          "type": "text",
+          "text": "You are part of what makes this work possible.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#F7F2E9",
+          "align": "center",
+          "padding": 32,
+          "fontSize": 24,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_207",
+          "type": "text",
+          "text": "If you made a donation, please retain the confirmation sent with your gift for your records. Contact our team if you need help finding an acknowledgment.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_208",
+          "type": "button",
+          "text": "Stay connected to the work",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 16,
+          "callToAction": {
+            "name": "Stay connected to the work",
+            "description": "Discover the work and ways to participate.",
+            "action_label": "Stay connected to the work",
+            "action_url": "[LEARN_MORE_URL]",
+            "action_id": "",
+            "trackable": false
+          }
+        },
+        {
+          "id": "design_209",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_211",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "THX-02",
+    "name": "Event Attendance Thank You",
+    "category": "donation-thank-you",
+    "style": "Friendly and Community-Oriented",
+    "description": "A post-event note with room for connection, reflection and future participation.",
+    "subject": "Thank you for being part of the gathering",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A post-event note with room for connection, reflection and future participation.",
+      "blocks": [
+        {
+          "id": "design_223",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_212",
+          "type": "heading",
+          "text": "It was good\nto be together.",
+          "url": "",
+          "alt": "",
+          "color": "#FFFFFF",
+          "background": "#183C3B",
+          "align": "center",
+          "padding": 36,
+          "fontSize": 40,
+          "weight": 700
+        },
+        {
+          "id": "design_213",
+          "type": "text",
+          "text": "Hello {{contact.first_name | default:\"Friend\"}},",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_214",
+          "type": "text",
+          "text": "Thank you for making time to connect with our community. Your presence helps make a gathering more than a date on a calendar.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_219",
+          "type": "columns",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "columns": [
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_215",
+                  "type": "heading",
+                  "text": "Keep the conversation going",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_216",
+                  "type": "text",
+                  "text": "What stayed with you? We would love to hear your reflections and ideas.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_217",
+                  "type": "heading",
+                  "text": "Find your next connection",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_218",
+                  "type": "text",
+                  "text": "Stay in touch for future gatherings and new ways to take part.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "design_220",
+          "type": "divider",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#CDD8D6",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 16,
+          "fontSize": 16
+        },
+        {
+          "id": "design_221",
+          "type": "button",
+          "text": "Explore what is next",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 16,
+          "callToAction": {
+            "name": "Explore what is next",
+            "description": "Discover the work and ways to participate.",
+            "action_label": "Explore what is next",
+            "action_url": "[LEARN_MORE_URL]",
+            "action_id": "",
+            "trackable": false
+          }
+        },
+        {
+          "id": "design_222",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_224",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "THX-03",
+    "name": "Volunteer Appreciation",
+    "category": "donation-thank-you",
+    "style": "Elegant and Formal",
+    "description": "A warm handwritten-style letter centered on the value of time and care.",
+    "subject": "For the time and care you give",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A warm handwritten-style letter centered on the value of time and care.",
+      "blocks": [
+        {
+          "id": "design_233",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_225",
+          "type": "text",
+          "text": "A NOTE OF APPRECIATION",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_226",
+          "type": "heading",
+          "text": "Time is a gift.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 44,
+          "weight": 700,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_227",
+          "type": "text",
+          "text": "Hello {{contact.first_name | default:\"Friend\"}},",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_228",
+          "type": "text",
+          "text": "Thank you for the time, attention, and energy you share. A welcoming community is built through everyday acts of care, and we are grateful for yours.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_229",
+          "type": "text",
+          "text": "We value the questions you ask, the perspectives you bring, and the willingness to lend a hand. These things are part of the foundation of our work.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_230",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_231",
+          "type": "text",
+          "text": "There is no small role\nin a caring community.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#F7F2E9",
+          "align": "center",
+          "padding": 32,
+          "fontSize": 24,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_232",
+          "type": "button",
+          "text": "Stay involved",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 16,
+          "callToAction": {
+            "name": "Stay involved",
+            "description": "Discover the work and ways to participate.",
+            "action_label": "Stay involved",
+            "action_url": "[LEARN_MORE_URL]",
+            "action_id": "",
+            "trackable": false
+          }
+        },
+        {
+          "id": "design_234",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "THX-04",
+    "name": "Campaign Supporter Thank You",
+    "category": "donation-thank-you",
+    "style": "Bold Fundraising",
+    "description": "A results-oriented thank-you with live campaign figures and a strong closing note.",
+    "subject": "You helped keep this work moving",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A results-oriented thank-you with live campaign figures and a strong closing note.",
+      "blocks": [
+        {
+          "id": "design_245",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_235",
+          "type": "heading",
+          "text": "This is a shared effort.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#EFF4F3",
+          "align": "center",
+          "padding": 28,
+          "fontSize": 36,
+          "weight": 700
+        },
+        {
+          "id": "design_236",
+          "type": "campaign-progress",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#EFF4F3",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_237",
+          "type": "text",
+          "text": "Hello {{contact.first_name | default:\"Friend\"}},",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_238",
+          "type": "text",
+          "text": "Thank you for standing with this campaign. Whether you gave, shared, or helped someone discover the work, your support is appreciated.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_239",
+          "type": "campaign-summary",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_240",
+          "type": "divider",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#CDD8D6",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 16,
+          "fontSize": 16
+        },
+        {
+          "id": "design_241",
+          "type": "heading",
+          "text": "The story continues",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 22,
+          "weight": 700
+        },
+        {
+          "id": "design_242",
+          "type": "text",
+          "text": "Stay connected as we share updates and look toward the opportunities ahead.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_243",
+          "type": "button",
+          "text": "Keep in touch",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 16,
+          "callToAction": {
+            "name": "Keep in touch",
+            "description": "Discover the work and ways to participate.",
+            "action_label": "Keep in touch",
+            "action_url": "[LEARN_MORE_URL]",
+            "action_id": "",
+            "trackable": false
+          }
+        },
+        {
+          "id": "design_244",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_246",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "THX-05",
+    "name": "Sponsor Appreciation",
+    "category": "donation-thank-you",
+    "style": "Elegant and Formal",
+    "description": "A formal partnership acknowledgment with distinct appreciation and outlook sections.",
+    "subject": "With appreciation for your partnership",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A formal partnership acknowledgment with distinct appreciation and outlook sections.",
+      "blocks": [
+        {
+          "id": "design_258",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_247",
+          "type": "text",
+          "text": "PARTNERS IN PURPOSE",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_248",
+          "type": "heading",
+          "text": "Stronger, together.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#F7F2E9",
+          "align": "center",
+          "padding": 40,
+          "fontSize": 36,
+          "weight": 700,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_249",
+          "type": "text",
+          "text": "Hello {{contact.first_name | default:\"Friend\"}},",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_250",
+          "type": "text",
+          "text": "Thank you for your partnership and for taking an interest in our mission. We value the conversations and commitments that help bring people together around shared purpose.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_255",
+          "type": "columns",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "columns": [
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_251",
+                  "type": "heading",
+                  "text": "Shared values",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700,
+                  "font": "Georgia"
+                },
+                {
+                  "id": "design_252",
+                  "type": "text",
+                  "text": "Thoughtful partnerships begin with listening and a clear understanding of the work.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_253",
+                  "type": "heading",
+                  "text": "Looking ahead",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700,
+                  "font": "Georgia"
+                },
+                {
+                  "id": "design_254",
+                  "type": "text",
+                  "text": "We look forward to exploring how we can continue working together.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "design_256",
+          "type": "button",
+          "text": "Continue the conversation",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 16,
+          "callToAction": {
+            "name": "Continue the conversation",
+            "description": "Discover the work and ways to participate.",
+            "action_label": "Continue the conversation",
+            "action_url": "[LEARN_MORE_URL]",
+            "action_id": "",
+            "trackable": false
+          }
+        },
+        {
+          "id": "design_257",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_259",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "WEL-01",
+    "name": "Welcome to Our Community",
+    "category": "welcome-email",
+    "style": "Friendly and Community-Oriented",
+    "description": "An inviting welcome with three clear ways to begin participating.",
+    "subject": "Welcome—there is a place for you here",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "An inviting welcome with three clear ways to begin participating.",
+      "blocks": [
+        {
+          "id": "design_270",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_260",
+          "type": "heading",
+          "text": "You belong\nin this story.",
+          "url": "",
+          "alt": "",
+          "color": "#FFFFFF",
+          "background": "#183C3B",
+          "align": "center",
+          "padding": 36,
+          "fontSize": 40,
+          "weight": 700
+        },
+        {
+          "id": "design_261",
+          "type": "text",
+          "text": "Hello {{contact.first_name | default:\"Friend\"}},",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_262",
+          "type": "text",
+          "text": "Welcome to {{organization.name | default:\"our community\"}}. We are glad you found us. This is a place for people who care about making a difference and want to explore what that can look like together.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_267",
+          "type": "columns",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "columns": [
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_263",
+                  "type": "heading",
+                  "text": "Get to know us",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_264",
+                  "type": "text",
+                  "text": "Explore our mission and discover the work that brings us together.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_265",
+                  "type": "heading",
+                  "text": "Find your way in",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_266",
+                  "type": "text",
+                  "text": "Give time, share an idea, or simply stay curious. Start with what feels right for you.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "design_268",
+          "type": "button",
+          "text": "Get involved",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 16,
+          "callToAction": {
+            "name": "Get involved",
+            "description": "Discover the work and ways to participate.",
+            "action_label": "Get involved",
+            "action_url": "[LEARN_MORE_URL]",
+            "action_id": "",
+            "trackable": false
+          }
+        },
+        {
+          "id": "design_269",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_271",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "WEL-02",
+    "name": "New Donor Welcome",
+    "category": "welcome-email",
+    "style": "Minimal and Clean",
+    "description": "A donor introduction that sets expectations without inventing giving history.",
+    "subject": "A warm welcome, and a heartfelt thank you",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A donor introduction that sets expectations without inventing giving history.",
+      "blocks": [
+        {
+          "id": "design_282",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_272",
+          "type": "text",
+          "text": "THE START OF A CONNECTION",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_273",
+          "type": "heading",
+          "text": "Thank you for\nchoosing to care.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 36,
+          "weight": 700
+        },
+        {
+          "id": "design_274",
+          "type": "text",
+          "text": "Hello {{contact.first_name | default:\"Friend\"}},",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_275",
+          "type": "text",
+          "text": "Welcome to our supporter community. We appreciate your interest in our mission and look forward to helping you get to know the work.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_276",
+          "type": "divider",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#CDD8D6",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 16,
+          "fontSize": 16
+        },
+        {
+          "id": "design_277",
+          "type": "heading",
+          "text": "What you can expect",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 22,
+          "weight": 700
+        },
+        {
+          "id": "design_278",
+          "type": "text",
+          "text": "We will share stories, updates, and opportunities to connect. You can choose how to stay involved and update your email preferences whenever you need to.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_279",
+          "type": "text",
+          "text": "Good work grows through lasting relationships.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#F7F2E9",
+          "align": "center",
+          "padding": 32,
+          "fontSize": 24,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_280",
+          "type": "button",
+          "text": "Meet the organization",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 16,
+          "callToAction": {
+            "name": "Meet the organization",
+            "description": "Discover the work and ways to participate.",
+            "action_label": "Meet the organization",
+            "action_url": "[LEARN_MORE_URL]",
+            "action_id": "",
+            "trackable": false
+          }
+        },
+        {
+          "id": "design_281",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_283",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "WEL-03",
+    "name": "Volunteer Welcome",
+    "category": "welcome-email",
+    "style": "Minimal and Clean",
+    "description": "A practical onboarding guide with clear steps and an invitation to ask questions.",
+    "subject": "Let’s find your place on the team",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A practical onboarding guide with clear steps and an invitation to ask questions.",
+      "blocks": [
+        {
+          "id": "design_295",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_284",
+          "type": "heading",
+          "text": "Your next step\nstarts here.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 36,
+          "weight": 700
+        },
+        {
+          "id": "design_285",
+          "type": "text",
+          "text": "Hello {{contact.first_name | default:\"Friend\"}},",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_286",
+          "type": "text",
+          "text": "Thank you for your interest in volunteering. We look forward to learning about your skills, interests, and the time you would like to share.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_287",
+          "type": "heading",
+          "text": "01 / Explore the possibilities",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#EFF4F3",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 22,
+          "weight": 700
+        },
+        {
+          "id": "design_288",
+          "type": "text",
+          "text": "Read about the organization and consider the activities that interest you.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_289",
+          "type": "heading",
+          "text": "02 / Connect with our team",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#F7F2E9",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 22,
+          "weight": 700
+        },
+        {
+          "id": "design_290",
+          "type": "text",
+          "text": "Reach out to discuss current opportunities, accessibility needs, and availability.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_291",
+          "type": "heading",
+          "text": "03 / Prepare for your first day",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#EFF4F3",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 22,
+          "weight": 700
+        },
+        {
+          "id": "design_292",
+          "type": "text",
+          "text": "Our team can explain any orientation, training, or materials needed for your role.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_293",
+          "type": "button",
+          "text": "Connect with our team",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 16,
+          "callToAction": {
+            "name": "Connect with our team",
+            "description": "Discover the work and ways to participate.",
+            "action_label": "Connect with our team",
+            "action_url": "[LEARN_MORE_URL]",
+            "action_id": "",
+            "trackable": false
+          }
+        },
+        {
+          "id": "design_294",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_296",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "WEL-04",
+    "name": "Newsletter Subscriber Welcome",
+    "category": "welcome-email",
+    "style": "Editorial and Magazine",
+    "description": "An editorial welcome explaining what subscribers can expect in their inbox.",
+    "subject": "A new connection, delivered to your inbox",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "An editorial welcome explaining what subscribers can expect in their inbox.",
+      "blocks": [
+        {
+          "id": "design_311",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_297",
+          "type": "text",
+          "text": "WELCOME TO THE COMMUNITY EDIT",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_298",
+          "type": "heading",
+          "text": "Good stories.\nShared purpose.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 42,
+          "weight": 700,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_299",
+          "type": "divider",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#CDD8D6",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 16,
+          "fontSize": 16
+        },
+        {
+          "id": "design_300",
+          "type": "text",
+          "text": "Hello {{contact.first_name | default:\"Friend\"}},",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_301",
+          "type": "text",
+          "text": "Thanks for subscribing. We look forward to sharing a closer look at our work and the community around it.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_308",
+          "type": "columns",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "columns": [
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_302",
+                  "type": "text",
+                  "text": "IN YOUR INBOX",
+                  "url": "",
+                  "alt": "",
+                  "color": "#52636B",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 12,
+                  "weight": 700
+                },
+                {
+                  "id": "design_303",
+                  "type": "heading",
+                  "text": "Stories that connect",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_304",
+                  "type": "text",
+                  "text": "Thoughtful updates from the people and programs behind our mission.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_305",
+                  "type": "text",
+                  "text": "BEYOND YOUR INBOX",
+                  "url": "",
+                  "alt": "",
+                  "color": "#52636B",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 12,
+                  "weight": 700
+                },
+                {
+                  "id": "design_306",
+                  "type": "heading",
+                  "text": "Ways to participate",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_307",
+                  "type": "text",
+                  "text": "Invitations, opportunities, and ideas for getting involved on your own terms.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "design_309",
+          "type": "button",
+          "text": "Explore our latest work",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 16,
+          "callToAction": {
+            "name": "Explore our latest work",
+            "description": "Discover the work and ways to participate.",
+            "action_label": "Explore our latest work",
+            "action_url": "[LEARN_MORE_URL]",
+            "action_id": "",
+            "trackable": false
+          }
+        },
+        {
+          "id": "design_310",
+          "type": "text",
+          "text": "Your inbox is yours. Use the preference links below whenever you want to make a change.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 14
+        },
+        {
+          "id": "design_312",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "NEWS-01",
+    "name": "Monthly Newsletter",
+    "category": "newsletter",
+    "style": "Editorial and Magazine",
+    "description": "A magazine-style digest with a lead story and two supporting community sections.",
+    "subject": "Your community update",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A magazine-style digest with a lead story and two supporting community sections.",
+      "blocks": [
+        {
+          "id": "design_326",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_313",
+          "type": "text",
+          "text": "THE MONTHLY EDIT",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_314",
+          "type": "heading",
+          "text": "A little closer\nto the work.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 42,
+          "weight": 700,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_315",
+          "type": "divider",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#CDD8D6",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 16,
+          "fontSize": 16
+        },
+        {
+          "id": "design_316",
+          "type": "text",
+          "text": "FEATURED STORY",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_317",
+          "type": "campaign-summary",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_322",
+          "type": "columns",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "columns": [
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_318",
+                  "type": "heading",
+                  "text": "Around the community",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_319",
+                  "type": "text",
+                  "text": "Connection is part of our mission. Explore the latest opportunities to meet, learn, and participate.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_320",
+                  "type": "heading",
+                  "text": "On the horizon",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_321",
+                  "type": "text",
+                  "text": "Visit our website for upcoming events and ways to stay involved.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "design_323",
+          "type": "donation-cta",
+          "text": "Read the campaign story",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_324",
+          "type": "button",
+          "text": "Explore upcoming opportunities",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 16,
+          "callToAction": {
+            "name": "Explore upcoming opportunities",
+            "description": "Discover the work and ways to participate.",
+            "action_label": "Explore upcoming opportunities",
+            "action_url": "[LEARN_MORE_URL]",
+            "action_id": "",
+            "trackable": false
+          }
+        },
+        {
+          "id": "design_325",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_327",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "NEWS-02",
+    "name": "Impact Newsletter",
+    "category": "newsletter",
+    "style": "Bold Fundraising",
+    "description": "A data-led digest with live progress, mission context and a giving invitation.",
+    "subject": "The work, the progress, the possibilities",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A data-led digest with live progress, mission context and a giving invitation.",
+      "blocks": [
+        {
+          "id": "design_339",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_328",
+          "type": "heading",
+          "text": "Care in action.",
+          "url": "",
+          "alt": "",
+          "color": "#FFFFFF",
+          "background": "#183C3B",
+          "align": "center",
+          "padding": 36,
+          "fontSize": 40,
+          "weight": 700
+        },
+        {
+          "id": "design_329",
+          "type": "text",
+          "text": "A LOOK AT THE WORK",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_330",
+          "type": "campaign-progress",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#EFF4F3",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_331",
+          "type": "campaign-summary",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_336",
+          "type": "columns",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "columns": [
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_332",
+                  "type": "heading",
+                  "text": "Beyond the numbers",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_333",
+                  "type": "text",
+                  "text": "Progress also lives in the relationships built and the conversations that continue.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_334",
+                  "type": "heading",
+                  "text": "What comes next",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_335",
+                  "type": "text",
+                  "text": "Follow our updates to learn about current priorities and opportunities to help.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "design_337",
+          "type": "donation-cta",
+          "text": "Be part of the progress",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_338",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_340",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "NEWS-03",
+    "name": "Community Bulletin",
+    "category": "newsletter",
+    "style": "Friendly and Community-Oriented",
+    "description": "A noticeboard layout organizing announcements, events and volunteer information.",
+    "subject": "From your community noticeboard",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A noticeboard layout organizing announcements, events and volunteer information.",
+      "blocks": [
+        {
+          "id": "design_354",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_341",
+          "type": "heading",
+          "text": "Here, together.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#EFF4F3",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 36,
+          "weight": 700
+        },
+        {
+          "id": "design_342",
+          "type": "text",
+          "text": "YOUR COMMUNITY BULLETIN",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_347",
+          "type": "columns",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "columns": [
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_343",
+                  "type": "heading",
+                  "text": "On the calendar",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_344",
+                  "type": "text",
+                  "text": "Looking for a way to connect? Check our website for upcoming gatherings and current event details.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "width": 50,
+              "blocks": [
+                {
+                  "id": "design_345",
+                  "type": "heading",
+                  "text": "Lend a hand",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_346",
+                  "type": "text",
+                  "text": "Ask our team about volunteer opportunities that fit your interests and availability.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "design_348",
+          "type": "divider",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#CDD8D6",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 16,
+          "fontSize": 16
+        },
+        {
+          "id": "design_349",
+          "type": "heading",
+          "text": "Something to share?",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 22,
+          "weight": 700
+        },
+        {
+          "id": "design_350",
+          "type": "text",
+          "text": "Community knowledge is valuable. Get in touch with an idea, a question, or a resource that could help others connect.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_351",
+          "type": "button",
+          "text": "Visit the community hub",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 16,
+          "callToAction": {
+            "name": "Visit the community hub",
+            "description": "Discover the work and ways to participate.",
+            "action_label": "Visit the community hub",
+            "action_url": "[LEARN_MORE_URL]",
+            "action_id": "",
+            "trackable": false
+          }
+        },
+        {
+          "id": "design_352",
+          "type": "text",
+          "text": "A good community\nleaves room for another voice.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#F7F2E9",
+          "align": "center",
+          "padding": 32,
+          "fontSize": 24,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_353",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_355",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "NEWS-04",
+    "name": "Executive Update",
+    "category": "newsletter",
+    "style": "Elegant and Formal",
+    "description": "A leadership letter with a separate campaign briefing and forward-looking note.",
+    "subject": "A note from our team",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A leadership letter with a separate campaign briefing and forward-looking note.",
+      "blocks": [
+        {
+          "id": "design_368",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_356",
+          "type": "text",
+          "text": "FROM THE ORGANIZATION",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_357",
+          "type": "heading",
+          "text": "Taking the long view.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 40,
+          "weight": 700,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_358",
+          "type": "text",
+          "text": "Hello {{contact.first_name | default:\"Friend\"}},",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_359",
+          "type": "text",
+          "text": "The work of building a stronger community asks us to pay attention—to what people need, to what is changing, and to the relationships that make progress possible.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_360",
+          "type": "text",
+          "text": "We are grateful for the people who keep those questions alive. Thank you for the trust and curiosity you bring to our mission.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_361",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_362",
+          "type": "divider",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#CDD8D6",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 16,
+          "fontSize": 16
+        },
+        {
+          "id": "design_363",
+          "type": "text",
+          "text": "CAMPAIGN BRIEFING",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_364",
+          "type": "campaign-progress",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#EFF4F3",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_365",
+          "type": "heading",
+          "text": "Looking ahead",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 22,
+          "weight": 700,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_366",
+          "type": "text",
+          "text": "Follow our updates as we share current priorities and new opportunities for participation.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_367",
+          "type": "button",
+          "text": "Stay in the conversation",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 20,
+          "fontSize": 16,
+          "callToAction": {
+            "name": "Stay in the conversation",
+            "description": "Discover the work and ways to participate.",
+            "action_label": "Stay in the conversation",
+            "action_url": "[LEARN_MORE_URL]",
+            "action_id": "",
+            "trackable": false
+          }
+        },
+        {
+          "id": "design_369",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  },
+  {
+    "id": "NEWS-05",
+    "name": "Visual Storytelling Newsletter",
+    "category": "newsletter",
+    "style": "Image-Led Storytelling",
+    "description": "A photo-first editorial story with short captions and alternating narrative sections.",
+    "subject": "A closer look at our shared story",
+    "version": 1,
+    "document": {
+      "schemaVersion": 1,
+      "previewText": "A photo-first editorial story with short captions and alternating narrative sections.",
+      "blocks": [
+        {
+          "id": "design_383",
+          "type": "text",
+          "text": "{{organization.name | default:\"Our community\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_370",
+          "type": "campaign-image",
+          "text": "",
+          "url": "",
+          "alt": "A view of the work your support makes possible",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": "",
+          "width": 600
+        },
+        {
+          "id": "design_371",
+          "type": "text",
+          "text": "IN FOCUS",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 12,
+          "weight": 700
+        },
+        {
+          "id": "design_372",
+          "type": "heading",
+          "text": "See the possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 44,
+          "weight": 700,
+          "font": "Georgia"
+        },
+        {
+          "id": "design_373",
+          "type": "campaign-summary",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_377",
+          "type": "columns",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 0,
+          "fontSize": 16,
+          "columns": [
+            {
+              "width": 45,
+              "blocks": [
+                {
+                  "id": "design_374",
+                  "type": "text",
+                  "text": "Care starts\nwith attention.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#F7F2E9",
+                  "align": "center",
+                  "padding": 32,
+                  "fontSize": 24,
+                  "font": "Georgia"
+                }
+              ]
+            },
+            {
+              "width": 55,
+              "blocks": [
+                {
+                  "id": "design_375",
+                  "type": "heading",
+                  "text": "Look a little closer",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 22,
+                  "weight": 700
+                },
+                {
+                  "id": "design_376",
+                  "type": "text",
+                  "text": "Behind each piece of work is a community of people, ideas, and relationships. Take a moment to explore the story.",
+                  "url": "",
+                  "alt": "",
+                  "color": "#253238",
+                  "background": "#FFFFFF",
+                  "align": "left",
+                  "padding": 20,
+                  "fontSize": 16
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "design_378",
+          "type": "divider",
+          "text": "",
+          "url": "",
+          "alt": "",
+          "color": "#CDD8D6",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 16,
+          "fontSize": 16
+        },
+        {
+          "id": "design_379",
+          "type": "heading",
+          "text": "Stay curious. Stay connected.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 22,
+          "weight": 700
+        },
+        {
+          "id": "design_380",
+          "type": "text",
+          "text": "There is always more to learn about the work and the people around it. We are glad you are here for the next chapter.",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 20,
+          "fontSize": 16
+        },
+        {
+          "id": "design_381",
+          "type": "donation-cta",
+          "text": "Explore the story",
+          "url": "",
+          "alt": "",
+          "color": "#183C3B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 28,
+          "fontSize": 16,
+          "resourceType": "campaign",
+          "resourceId": ""
+        },
+        {
+          "id": "design_382",
+          "type": "text",
+          "text": "With gratitude,\nThe team at {{organization.name | default:\"your community organization\"}}",
+          "url": "",
+          "alt": "",
+          "color": "#253238",
+          "background": "#FFFFFF",
+          "align": "left",
+          "padding": 28,
+          "fontSize": 15
+        },
+        {
+          "id": "design_384",
+          "type": "footer",
+          "text": "Together, we can make room for more possibility.",
+          "url": "",
+          "alt": "",
+          "color": "#52636B",
+          "background": "#FFFFFF",
+          "align": "center",
+          "padding": 24,
+          "fontSize": 12
+        }
+      ]
+    }
+  }
+]

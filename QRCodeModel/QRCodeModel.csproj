@@ -1,0 +1,49 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>ScanPay.QRCode.Model</RootNamespace>
+    <AssemblyName>ScanPay.QRCode.Model</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="CampaignDonation.cs" />
+    <Compile Remove="Request\CreateBillQRCodeRequest.cs" />
+    <Compile Remove="Request\CreateCashDepositQRCodeRequest.cs" />
+    <Compile Remove="Request\CreateCashWithdrawQRCodeRequest.cs" />
+    <Compile Remove="Request\CreateGiftCardQRCodeRequest.cs" />
+    <Compile Remove="Request\CreateOnlineRetailQRCodeRequest.cs" />
+    <Compile Remove="Request\CreateReceiptQRCodeRequest.cs" />
+    <Compile Remove="Request\CreateReloadableCardQRCodeRequest.cs" />
+    <Compile Remove="Request\CreateSignInQRCodeRequest.cs" />
+    <Compile Remove="Request\CreateTableQRCodeRequest.cs" />
+    <Compile Remove="Request\CreateTransactionQRCode.cs" />
+    <Compile Remove="Request\GetTableQRCodeRequest.cs" />
+    <Compile Remove="Request\GetTableQRCodesRequest.cs" />
+    <Compile Remove="Request\RemoveTableQRCodeRequest.cs" />
+    <Compile Remove="Request\UpdateTableQRCodeRequest.cs" />
+    <Compile Remove="Response\CreateBillQRCodeResponse.cs" />
+    <Compile Remove="Response\CreateCashDepositQRCodeResponse.cs" />
+    <Compile Remove="Response\CreateCashWithdrawQRCodeResponse.cs" />
+    <Compile Remove="Response\CreateGiftCardQRCodeResponse.cs" />
+    <Compile Remove="Response\CreateOnlineRetailQRCodeResponse.cs" />
+    <Compile Remove="Response\CreateReceiptQRCodeResponse.cs" />
+    <Compile Remove="Response\CreateReloadableQRCodeResponse.cs" />
+    <Compile Remove="Response\CreateSignInQRCodeResponse.cs" />
+    <Compile Remove="Response\CreateTableQRCodeResponse.cs" />
+    <Compile Remove="Response\CreateTransactionQRCodeResponse.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AWSSDK.SecurityToken" Version="4.0.5.8" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DataModel\DataModel.csproj" />
+    <ProjectReference Include="..\FileModel\FileModel.csproj" />
+    <ProjectReference Include="..\NotificationModel\NotificationModel.csproj" />
+    <ProjectReference Include="..\QueueModel\QueueModel.csproj" />
+    <ProjectReference Include="..\UtilityModel\UtilityModel.csproj" />
+  </ItemGroup>
+
+</Project>

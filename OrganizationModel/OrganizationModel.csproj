@@ -1,0 +1,77 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>ScanPay.Organization.Model</RootNamespace>
+    <AssemblyName>ScanPay.Organization.Model</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="BackOfficeSettings.cs" />
+    <Compile Remove="CampaignDashboardInfo.cs" />
+    <Compile Remove="Customer.cs" />
+    <Compile Remove="DaysOfOperation.cs" />
+    <Compile Remove="Favorite.cs" />
+    <Compile Remove="FundingProject.cs" />
+    <Compile Remove="GetMyGiftCardsRequest.cs" />
+    <Compile Remove="GetMyRewardsRequest.cs" />
+    <Compile Remove="HoursOfOperation.cs" />
+    <Compile Remove="OrganizationLocation.cs" />
+    <Compile Remove="OrganizationSummary.cs" />
+    <Compile Remove="POSAttributes.cs" />
+    <Compile Remove="ProcessingFee.cs" />
+    <Compile Remove="ProductItem.cs" />
+    <Compile Remove="Request\AddPOSRequest.cs" />
+    <Compile Remove="Request\CreateFundingProjectRequest.cs" />
+    <Compile Remove="Request\GetActiveLoyaltyProgramsRequest.cs" />
+    <Compile Remove="Request\GetAvailableDiscountProgramsRequest.cs" />
+    <Compile Remove="Request\GetAvailableProjectsRequest.cs" />
+    <Compile Remove="Request\GetAvailableRewardsProgramsRequest.cs" />
+    <Compile Remove="Request\GetCampaignDashboardInfoRequest.cs" />
+    <Compile Remove="Request\GetLocationTablesRequest.cs" />
+    <Compile Remove="Request\GetPOSRequest.cs" />
+    <Compile Remove="Request\GetProjectRequest.cs" />
+    <Compile Remove="Request\GetProjectsRequest.cs" />
+    <Compile Remove="Request\GetReceiptRequest.cs" />
+    <Compile Remove="Request\ParseReceiptDataFileRequest.cs" />
+    <Compile Remove="Request\RemoveLocationTableRequest.cs" />
+    <Compile Remove="Request\RemovePOSRequest.cs" />
+    <Compile Remove="Request\TableRequest.cs" />
+    <Compile Remove="Request\UpdateFeeSettingsRequest.cs" />
+    <Compile Remove="Request\UpdateFundingProjectRequest.cs" />
+    <Compile Remove="Request\UpdatePOSRequest.cs" />
+    <Compile Remove="Response\CreateFundingProjectResponse.cs" />
+    <Compile Remove="Response\GetActiveLoyaltyProgramsResponse.cs" />
+    <Compile Remove="Response\GetAvailableProjectsResponse.cs" />
+    <Compile Remove="Response\GetBillsResponse.cs" />
+    <Compile Remove="Response\GetLoyaltyProgramsUsedResponse.cs" />
+    <Compile Remove="Response\GetOnlineRetailResponse.cs" />
+    <Compile Remove="Response\GetOrganizationCustomerResponse.cs" />
+    <Compile Remove="Response\GetOrganizationResponse.cs" />
+    <Compile Remove="RewardsDb.cs" />
+    <Compile Remove="RewardsProgram.cs" />
+    <Compile Remove="RewardsProgramDb.cs" />
+    <Compile Remove="Store.cs" />
+    <Compile Remove="StoreCart.cs" />
+    <Compile Remove="SubscriptionSummary.cs" />
+    <Compile Remove="TransactionsTrendData.cs" />
+    <Compile Remove="UpdateBackOfficeSettingsRequest.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AWSSDK.SecurityToken" Version="4.0.5.8" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="ServiceStack.Aws.Core" Version="8.10.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AccountModel\AccountModel.csproj" />
+    <ProjectReference Include="..\DataModel\DataModel.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Templates/fundraising-poster-letter.html" LogicalName="FundraisingPoster.Template" />
+    <EmbeddedResource Include="Templates/general-fund-photo-white-letter.html" LogicalName="GeneralFundPoster.Template" />
+    <EmbeddedResource Include="Templates/giveanywhere-logo.png" LogicalName="GeneralFundPoster.Logo" />
+  </ItemGroup>
+</Project>

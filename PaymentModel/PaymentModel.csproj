@@ -1,0 +1,45 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>ScanPay.Payment.Model</RootNamespace>
+    <AssemblyName>ScanPay.Payment.Model</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="CollectFeesRequest.cs" />
+    <Compile Remove="FeesDb.cs" />
+    <Compile Remove="PaymentInfo_bak.cs" />
+    <Compile Remove="Request\AddingRunningTotalRequest.cs" />
+    <Compile Remove="Request\AddMerchantFeeRequest.cs" />
+    <Compile Remove="Request\AddTransactionFeeRequest.cs" />
+    <Compile Remove="Request\CartPaymentRequest.cs" />
+    <Compile Remove="Request\GetFeesCollectedRequest.cs" />
+    <Compile Remove="Request\GetRunningTotalRequest.cs" />
+    <Compile Remove="Request\PayGiftCardRequest.cs" />
+    <Compile Remove="Request\PayReloadableCardRequest.cs" />
+    <Compile Remove="Response\GetFeesCollectedResponse.cs" />
+    <Compile Remove="Response\GetRunningTotalResponse.cs" />
+    <Compile Remove="Response\GroupRequestReceipt.cs" />
+    <Compile Remove="SyncBackOfficeRequest.cs" />
+    <Compile Remove="TransactionDetails.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AWSSDK.SecurityToken" Version="4.0.5.8" />
+    <PackageReference Include="ServiceStack.Aws" Version="10.0.6" />
+    <PackageReference Include="ServiceStack.Aws.Core" Version="8.10.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CRMModel\CRMModel.csproj" />
+    <ProjectReference Include="..\DataModel\DataModel.csproj" />
+    <ProjectReference Include="..\FileModel\FileModel.csproj" />
+    <ProjectReference Include="..\OrganizationModel\OrganizationModel.csproj" />
+    <ProjectReference Include="..\ProcessorModel\ProcessorModel.csproj" />
+    <ProjectReference Include="..\PromoCodeModel\PromoCodeModel.csproj" />
+    <ProjectReference Include="..\QueueModel\QueueModel.csproj" />
+    <ProjectReference Include="..\SubscriptionModel\SubscriptionModel.csproj" />
+  </ItemGroup>
+
+</Project>

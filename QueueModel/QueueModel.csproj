@@ -1,0 +1,46 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>ScanPay.Queue.Model</AssemblyName>
+    <RootNamespace>ScanPay.Queue.Model</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="BuyGiftCardPayload.cs" />
+    <Compile Remove="BuyReloadableCardPayload.cs" />
+    <Compile Remove="CareOf.cs" />
+    <Compile Remove="DeployBuildPayload.cs" />
+    <Compile Remove="EmailMessagePayload.cs" />
+    <Compile Remove="EnrollLoyaltyPayload.cs" />
+    <Compile Remove="QueueSettings.cs" />
+    <Compile Remove="TableRequestPayload.cs" />
+    <Compile Remove="TriggerPayloadType.cs" />
+    <Compile Remove="UpdateCacheDataPayload.cs" />
+    <Compile Remove="UpdateCacheDataQueue.cs" />
+    <Compile Remove="UpdateReceiptPayload.cs" />
+    <Compile Remove="UploadReceiptImagePayload.cs" />
+    <Compile Remove="UploadReceiptTextPayload.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Amazon.Lambda.Core" Version="2.8.0" />
+    <PackageReference Include="AWSSDK.Core" Version="4.0.3.11" />
+    <PackageReference Include="AWSSDK.KeyManagementService" Version="4.0.8.7" />
+    <PackageReference Include="AWSSDK.Lambda" Version="4.0.12.5" />
+    <PackageReference Include="AWSSDK.SecurityToken" Version="4.0.5.8" />
+    <PackageReference Include="ServiceStack.Aws" Version="10.0.6" />
+    <PackageReference Include="ServiceStack.Aws.Core" Version="8.10.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DataModel\DataModel.csproj" />
+    <ProjectReference Include="..\FileModel\FileModel.csproj" />
+    <ProjectReference Include="..\UtilityModel\UtilityModel.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Response\" />
+  </ItemGroup>
+
+</Project>

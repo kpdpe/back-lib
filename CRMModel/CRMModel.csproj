@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>ScanPay.CRM.Model</AssemblyName>
+    <RootNamespace>ScanPay.CRM.Model</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\AccountModel\AccountModel.csproj" />
+    <ProjectReference Include="..\ResourceCenterModel\ResourceCenterModel.csproj" />
+    <ProjectReference Include="..\DataModel\DataModel.csproj" />
+    <ProjectReference Include="..\DataStoreModel\DataStoreModel.csproj" />
+    <ProjectReference Include="..\NotificationModel\NotificationModel.csproj" />
+    <ProjectReference Include="..\OrganizationModel\OrganizationModel.csproj" />
+    <ProjectReference Include="..\QueueModel\QueueModel.csproj" />
+    <ProjectReference Include="..\UtilityModel\UtilityModel.csproj" />
+    <ProjectReference Include="..\WalletModel\WalletModel.csproj" />
+  </ItemGroup>
+
+  <ItemGroup><PackageReference Include="AWSSDK.SecretsManager" Version="4.0.0" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="Templates\DefaultEmailDesigns.json" /></ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="SkiaSharp" Version="3.119.1" />
+    <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="3.119.2" />
+  </ItemGroup>
+  <ItemGroup><ProjectReference Include="..\ArtifactModel\ArtifactModel.csproj" /></ItemGroup>
+</Project>

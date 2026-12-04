@@ -1,0 +1,22 @@
+using Newtonsoft.Json;
+using ScanPay.DataModel.Model;
+using ScanPay.Utility.Model;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace ScanPay.Payment.Model
+{
+    public class CampaignPaymentRequest : LambdaRequest
+    {
+        [JsonProperty("organization_id")]
+        public string OrganizationID { get; set; } = DefaultValue.EMPTY_STRING;
+
+        [JsonProperty("campaign_id")]
+        public string CampaignID { get; set; } = DefaultValue.EMPTY_STRING;
+
+        [JsonProperty("payment_info")]
+        public PaymentInfo PaymentInfo { get; set; } = null;
+
+    }
+}

@@ -1,0 +1,14 @@
+using Newtonsoft.Json;
+using ScanPay.DataModel.Model.Data;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace ScanPay.File.Model
+{
+    public class UploadDisplayImageRequest : UploadImageRequest
+    {
+        [JsonProperty("image_type")]
+        public string Type { get; set; } = ImageType.TypeToString(ImageType.Type.Display);
+    }
+}

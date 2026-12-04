@@ -1,0 +1,28 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <AssemblyName>ScanPay.ScheduleTask.Model</AssemblyName>
+    <RootNamespace>ScanPay.ScheduleTask.Model</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="ScheduleTaskGroups.cs" />
+    <Compile Remove="ScheduleTaskOperation.cs" />
+    <Compile Remove="ScheduleTaskPriority.cs" />
+    <Compile Remove="ScheduleTaskService.cs" />
+    <Compile Remove="ScheduleTaskStatus.cs" />
+    <Compile Remove="ScheduleTaskTypes.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CRMModel\CRMModel.csproj" />
+    <ProjectReference Include="..\DataModel\DataModel.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Response\" />
+    <Folder Include="Response\" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,100 @@
+[
+  {
+    "token": "[CONTENT_DETAILS]",
+    "definition": "Author-provided facts to use when drafting an email.",
+    "personalize": {
+      "label": "Additional context",
+      "input_type": "multiline",
+      "target": "facts",
+      "max_length": 1500,
+      "order": 10,
+      "goal_labels": {
+        "donate": "Fundraising objective",
+        "event": "Event highlights or attendance details",
+        "update": "Key update or milestone",
+        "thanks": "Reason for appreciation",
+        "welcome": "Key programs or initiatives"
+      }
+    }
+  },
+  {
+    "token": "[CONTENT_CTA]",
+    "definition": "Preferred call-to-action wording, not a destination URL.",
+    "personalize": {
+      "label": "Primary call to action",
+      "max_length": 100,
+      "order": 20,
+      "target": "instruction",
+      "goals": [
+        "donate",
+        "event",
+        "update",
+        "thanks",
+        "welcome"
+      ],
+      "goal_labels": {
+        "thanks": "Next engagement opportunity"
+      }
+    }
+  },
+  {
+    "token": "[CONTENT_TONE]",
+    "definition": "Writing style for AI-generated copy.",
+    "personalize": {
+      "label": "Writing style",
+      "input_type": "select",
+      "target": "tone",
+      "max_length": 100,
+      "order": 30,
+      "default_value": "Warm & Personal",
+      "options": [
+        "Warm & Personal",
+        "Professional",
+        "Inspiring",
+        "Urgent",
+        "Friendly & Conversational"
+      ]
+    }
+  },
+  {
+    "token": "[CONTENT_INSTRUCTIONS]",
+    "definition": "Additional directions for drafting the email.",
+    "personalize": {
+      "label": "Additional instructions",
+      "input_type": "multiline",
+      "target": "instruction",
+      "max_length": 200,
+      "advanced": true,
+      "order": 40
+    }
+  },
+  {
+    "token": "[CONTENT_LENGTH]",
+    "definition": "Preferred length of the generated email.",
+    "personalize": {
+      "label": "Email length",
+      "input_type": "select",
+      "target": "instruction",
+      "max_length": 50,
+      "default_value": "Standard",
+      "options": [
+        "Short",
+        "Standard",
+        "Detailed"
+      ],
+      "advanced": true,
+      "order": 50
+    }
+  },
+  {
+    "token": "[CONTENT_EMPHASIS]",
+    "definition": "Points the author wants emphasized.",
+    "personalize": {
+      "label": "Points to emphasize",
+      "target": "instruction",
+      "max_length": 150,
+      "advanced": true,
+      "order": 60
+    }
+  }
+]
