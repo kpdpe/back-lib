@@ -48,6 +48,12 @@ namespace ScanPay.DataModel.Model
 
         public string Notes { get; set; } = DefaultValue.EMPTY_STRING;
 
+        // set once the Complete Order Email (GIVE-2980) has been sent, so each
+        // person receives just one reminder
+        public bool CompleteOrderEmailSent { get; set; } = false;
+
+        public DateTime? CompleteOrderEmailSentDate { get; set; } = null;
+
 
     }
 }

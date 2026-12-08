@@ -1,10 +1,12 @@
 using Amazon.DynamoDBv2.Model;
 using Amazon.Lambda.Core;
+using Amazon.SimpleEmailV2.Model;
 using Ical.Net;
 using Ical.Net.CalendarComponents;
 using Ical.Net.DataTypes;
 using Newtonsoft.Json;
 using ScanPay.Account.Model;
+using ScanPay.DataModel.Message;
 using ScanPay.DataModel.Model;
 using ScanPay.Event.Model;
 using ScanPay.File.Model;
@@ -693,6 +695,8 @@ namespace ScanPay.Class.Model
                     TotalAmount = dbSignupOrder.TotalAmount,
                     TransactionID = dbSignupOrder.TransactionID,
                     xReferenceID = dbSignupOrder.xReferenceID,
+                    CompleteOrderEmailSent = dbSignupOrder.CompleteOrderEmailSent,
+                    CompleteOrderEmailSentDate = dbSignupOrder.CompleteOrderEmailSentDate,
                     CreateDate = dbSignupOrder.CreateDate
                 };
             }
@@ -1209,6 +1213,154 @@ namespace ScanPay.Class.Model
             }
 
             return orders;
+        }
+
+        /// <summary>
+        /// GIVE-2980: send the Complete Order Email to every class order that
+        /// has an amount due. One reminder per person: an order is skipped
+        /// once its reminder has been sent, and the reminder is recorded only
+        /// after the email send is confirmed, so a failed send stays retryable
+        /// while a sent one is never repeated.
+        /// </summary>
+        public static async Task<CompleteOrderEmailResult> SendCompleteOrderEmailsAsync(string accountID, string organizationID, ILambdaContext context)
+        {
+            CompleteOrderEmailResult result = new CompleteOrderEmailResult();
+
+            List<SignupOrder> orders = await GetOrdersAsync(accountID, "all", context);
+            if (FormatValue.IsNull(orders))
+            {
+                return result;
+            }
+
+            foreach (SignupOrder order in orders)
+            {
+                CompleteOrderEmailOrderResult orderResult = new CompleteOrderEmailOrderResult()
+                {
+                    SignupOrderID = order.SignupOrderID,
+                    Email = order.Email
+                };
+                result.Orders.Add(orderResult);
+
+                try
+                {
+                    if (FormatValue.EmptyValue(order.Email))
+                    {
+                        orderResult.Reason = "no email address";
+                        result.SkippedCount++;
+                        continue;
+                    }
+
+                    if (order.CompleteOrderEmailSent)
+                    {
+                        orderResult.Reason = "reminder already sent";
+                        result.SkippedCount++;
+                        continue;
+                    }
+
+                    if (!HasAmountDue(order))
+                    {
+                        orderResult.Reason = "no amount due";
+                        result.SkippedCount++;
+                        continue;
+                    }
+
+                    List<SignupOrderItem> items = await GetOrderItemsAsync(order.SignupOrderID, context, useCache: false);
+                    SignupOrderItem item = items?.FirstOrDefault(i => FormatValue.NotEmptyValue(i.ClassID));
+                    if (FormatValue.IsNull(item) || (!item.ClassDate.HasValue && !item.ActiveClassDate.HasValue))
+                    {
+                        orderResult.Reason = "no class on order";
+                        result.SkippedCount++;
+                        continue;
+                    }
+
+                    DateTime classDate = item.ClassDate ?? item.ActiveClassDate.Value;
+                    if (await GetAvailbeCapacityAsync(item.ClassID, classDate, context) <= 0)
+                    {
+                        orderResult.Reason = "class full";
+                        result.SkippedCount++;
+                        continue;
+                    }
+
+                    string className = item.Name;
+                    if (FormatValue.EmptyValue(className))
+                    {
+                        DataModel.Model.Class dbClass = await GetClassAsync(accountID, item.ClassID, context);
+                        if (FormatValue.NotNull(dbClass))
+                        {
+                            className = dbClass.Name;
+                        }
+                    }
+
+                    string completeUrl = FormatValue.ClassSignupUrl(organizationID, order.SignupOrderID, context);
+                    string subject = $"Complete your class registration — {className}";
+                    string body = BuildCompleteOrderEmailBody(order, className, classDate, completeUrl);
+
+                    await NotificationOperation.ProcessEmailAsync(
+                        FromEmail.NameToString(FromEmail.Name.NoReply),
+                        order.Email, subject, body, new List<MessageTag>(), asHtml: true, context);
+
+                    // record the reminder only after the send is confirmed
+                    await DbCRUD<SignupOrderDb>.UpdateAsync(order.SignupOrderID, context, put: () => new SignupOrderDb
+                    {
+                        CompleteOrderEmailSent = true,
+                        CompleteOrderEmailSentDate = DefaultValue.UtcNow(),
+                        LastUpdate = DefaultValue.UtcNow()
+                    });
+
+                    orderResult.Sent = true;
+                    result.SentCount++;
+                }
+                catch (Exception ex)
+                {
+                    Logger.Error($"ClassManager::SendCompleteOrderEmails order {order.SignupOrderID}", ex, context);
+                    orderResult.Reason = ex.Message;
+                    result.SkippedCount++;
+                }
+            }
+
+            return result;
+        }
+
+        /// <summary>
+        /// GIVE-2980: an order has an amount due when it still owes money.
+        /// SignupOrder carries no paid-amount/balance field, so an unpaid
+        /// status with a total above zero is the rule (same as the frontend).
+        /// </summary>
+        private static bool HasAmountDue(SignupOrder order)
+        {
+            if (FormatValue.IsNull(order) || order.TotalAmount <= 0M || FormatValue.EmptyValue(order.StatusState))
+            {
+                return false;
+            }
+
+            StatusStateType.Type status = StatusStateType.StringToStatus(order.StatusState);
+            return status == StatusStateType.Type.Ordered
+                || status == StatusStateType.Type.Pending
+                || status == StatusStateType.Type.PendingPayment
+                || status == StatusStateType.Type.PendingSettlement;
+        }
+
+        /// <summary>
+        /// GIVE-2980: the Complete Order Email body. Carries the class name,
+        /// the registration date, the class date, the exact bold reminder from
+        /// the ticket, and the link that completes the registration.
+        /// </summary>
+        private static string BuildCompleteOrderEmailBody(SignupOrder order, string className, DateTime classDate, string completeUrl)
+        {
+            string safeClassName = System.Net.WebUtility.HtmlEncode(className);
+            string safeUrl = System.Net.WebUtility.HtmlEncode(completeUrl);
+            string registrationDate = order.CreateDate.ToString("yyyy-MM-dd");
+            string classDateText = classDate.ToString("yyyy-MM-dd HH:mm");
+
+            return "<p>Hello,</p>"
+                + $"<p>Your registration for <b>{safeClassName}</b> is not complete &mdash; an amount is still due.</p>"
+                + "<p>"
+                + $"Class Name: {safeClassName}<br/>"
+                + $"Date of Registration: {registrationDate}<br/>"
+                + $"Class Date: {classDateText}"
+                + "</p>"
+                + "<p><b>To ensure reservation for class you must complete the checkout process by clicking the link below. Your spot will not be held until payment is complete.</b></p>"
+                + $"<p><a href=\"{safeUrl}\">Complete your registration</a></p>";
         }
 
         public static async Task<List<SignupOrderItem>> GetOrderItemsAsync(string orderID, ILambdaContext context, bool useCache=true)

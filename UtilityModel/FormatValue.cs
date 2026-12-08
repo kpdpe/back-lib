@@ -1298,6 +1298,33 @@ namespace ScanPay.Utility.Model
             return isEmbeddedMode ? $"{url}&embedded=1" : url;
         }
 
+        /// <summary>
+        /// GIVE-2980: link that lets a class registrant complete an unpaid
+        /// order. The white site's classsignup page loads the order from the
+        /// path and the organization from the query string.
+        /// </summary>
+        public static string ClassSignupUrl(string organizationID, string orderID, ILambdaContext context, string qrcodeID = "")
+        {
+            string url = "";
+
+            string runway = AWSBaseClass.GetAlias(context);
+            if (RunwayType.StringToType(runway) == RunwayType.Type.Prod)
+            {
+                url = $"https://campaign.gogiveanywhere.com/class/classsignup/{orderID}?organizationid={organizationID}";
+            }
+            else
+            {
+                url = $"https://stage.campaign.gogiveanywhere.com/class/classsignup/{orderID}?organizationid={organizationID}";
+            }
+
+            if (FormatValue.NotEmptyValue(qrcodeID))
+            {
+                url = $"{url}&qrcode_id={qrcodeID}";
+            }
+
+            return url;
+        }
+
         public static string CampaignUrl(string organizationID, string campaignID, ILambdaContext context, bool isEmbeddedMode = false)
         {
             string url = "";

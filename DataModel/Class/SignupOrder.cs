@@ -59,6 +59,14 @@ namespace ScanPay.DataModel.Model
         [JsonProperty("notes")]
         public string Notes { get; set; } = DefaultValue.EMPTY_STRING;
 
+        // set once the Complete Order Email (GIVE-2980) has been sent, so each
+        // person receives just one reminder
+        [JsonProperty("complete_order_email_sent")]
+        public bool CompleteOrderEmailSent { get; set; } = false;
+
+        [JsonProperty("complete_order_email_sent_date")]
+        public DateTime? CompleteOrderEmailSentDate { get; set; } = null;
+
         [JsonProperty("additional_info")]
         public List<DataFieldItem>? AdditionalInfo { get; set; } = null;
     }
