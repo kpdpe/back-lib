@@ -237,6 +237,10 @@ namespace ScanPay.Wallet.Model
                 {
                     cardTokens.Add(CardTokenFromPaymentSource(paymentSource));
                 }
+                // GIVE-3066: the same physical card can have one payment-source row
+                // per past donation, so the saved-card dropdown listed the same card
+                // once per row. Keep one token per card (brand + last four + expiry).
+                cardTokens = DeduplicateCardTokens(cardTokens);
             }
             catch (Exception ex) when (ex is not ResponseStatusException)
             {
@@ -245,6 +249,45 @@ namespace ScanPay.Wallet.Model
             }
 
             return cardTokens;
+        }
+
+        // One entry per physical card: two rows with the same brand, last four
+        // digits and expiry are the same card saved more than once. A row that
+        // cannot be identified (no brand or last four) is kept as-is. When the
+        // copies of a card differ by status, a 'ready' copy is kept so the card
+        // stays usable for payment.
+        private static List<CardToken> DeduplicateCardTokens(List<CardToken> tokens)
+        {
+            Dictionary<string, CardToken> seen = new Dictionary<string, CardToken>(StringComparer.OrdinalIgnoreCase);
+            List<CardToken> deduped = new List<CardToken>();
+            foreach (CardToken token in tokens)
+            {
+                string brand = (token.Brand ?? "").Trim();
+                string lastFour = (token.LastFourDigits ?? "").Trim();
+                if (string.IsNullOrEmpty(brand) || string.IsNullOrEmpty(lastFour))
+                {
+                    deduped.Add(token);
+                    continue;
+                }
+                string key = brand + "|" + lastFour + "|" + token.ExpirationMonth + "|" + token.ExpirationYear;
+                if (!seen.TryGetValue(key, out CardToken existing))
+                {
+                    seen[key] = token;
+                    deduped.Add(token);
+                }
+                else if (!IsCardReady(existing) && IsCardReady(token))
+                {
+                    deduped[deduped.IndexOf(existing)] = token;
+                    seen[key] = token;
+                }
+            }
+            return deduped;
+        }
+
+        private static bool IsCardReady(CardToken token)
+        {
+            if (token == null || string.IsNullOrEmpty(token.StatusState)) return false;
+            return StatusStateType.StringToStatus(token.StatusState) == StatusStateType.Type.Ready;
         }
 
         public CardToken CardTokenFromPaymentSourceDb(WalletPaymentSourceDb paymentSourceDb)
