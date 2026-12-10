@@ -1,5 +1,6 @@
 ﻿using Amazon.Lambda.Core;
 using Newtonsoft.Json;
+using ScanPay.Class.Model;
 using ScanPay.DataModel.Model;
 using ScanPay.QRCode.Model;
 using ScanPay.Utility.Model;
@@ -308,6 +309,53 @@ namespace ScanPay.Subscription.Model
         }
     }
 
+    public class ClassSummary : CapabilitySummaryDetails
+    {
+        public ClassSummary(string organizationID, ILambdaContext context)
+            : base(organizationID, context)
+        {
+        }
+
+        public override string GetCapabilityType()
+        {
+            return CapabilityType.TypeToString(CapabilityType.Type.Class);
+        }
+
+        public override async Task<SummaryDetailInfo> GetSummaryDetailInfoAsync()
+        {
+            SummaryDetailInfo summaryDetailInfo = new SummaryDetailInfo()
+            {
+                Capability = GetCapabilityType(),
+            };
+
+            List<DataModel.Model.Class> classes = await ClassOperation.GetClassesAsync(_organizationID, _context);
+            if (FormatValue.NotNull(classes))
+            {
+                long expiredCount = 0;
+
+                foreach (DataModel.Model.Class classInfo in classes)
+                {
+                    if (StatusStateType.StringToStatus(classInfo.StatusState) == StatusStateType.Type.Closed ||
+                        StatusStateType.StringToStatus(classInfo.StatusState) == StatusStateType.Type.Expired)
+                    {
+                        expiredCount++;
+                    }
+                }
+
+                // all classes
+                summaryDetailInfo.CreatedCount = classes.Count;
+
+                // expired = closed or expired
+                summaryDetailInfo.ExpiredCount = expiredCount;
+
+                // running = open or running
+                summaryDetailInfo.RunningCount = classes.Count - expiredCount;
+            }
+
+            return summaryDetailInfo;
+        }
+    }
+
     public class SubscriptionSummary
     {
         [JsonProperty("campaign_summary")]
@@ -324,5 +372,8 @@ namespace ScanPay.Subscription.Model
         
         [JsonProperty("raffle_summary")]
         public SummaryDetailInfo RaffleSummary { get; set; } = new SummaryDetailInfo();
+
+        [JsonProperty("class_summary")]
+        public SummaryDetailInfo ClassSummary { get; set; } = new SummaryDetailInfo();
     }
 }

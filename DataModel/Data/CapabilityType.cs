@@ -25,6 +25,7 @@ namespace ScanPay.DataModel.Model
             Community = 10,
             Campaign = 11,
             Event = 12,
+            Class = 13,
         }
 
         public static Type StringToType(string typeString)
@@ -48,6 +49,7 @@ switch (lowerCase)
                 case "analytics": type = Type.Analytics; break;
                 case "community": type = Type.Community; break;
                 case "campaign": type = Type.Campaign; break;
+                case "class": type = Type.Class; break;
                 default: type = Type.NA; break;
             }
 
@@ -73,6 +75,7 @@ switch (lowerCase)
                 case Type.Analytics: typeString = "analytics"; break;
                 case Type.Community: typeString = "community"; break;
                 case Type.Campaign: typeString = "campaign"; break;
+                case Type.Class: typeString = "class"; break;
                 default: type = Type.NA; break;
             }
 

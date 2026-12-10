@@ -760,13 +760,17 @@ namespace ScanPay.Subscription.Model
                 RaffleSummary raffleSummary = new RaffleSummary(organizationID, context);
                 SummaryDetailInfo raffleSummaryDetails = await raffleSummary.GetSummaryDetailInfoAsync();
 
+                ClassSummary classSummary = new ClassSummary(organizationID, context);
+                SummaryDetailInfo classSummaryDetails = await classSummary.GetSummaryDetailInfoAsync();
+
                 summary = new SubscriptionSummary()
                 {
                     AuctionSummary = auctionSummaryDetails,
                     CampaignSummary = campaignSummaryDetails,
                     EventSummary = eventSummaryDetails,
                     RaffleSummary = raffleSummaryDetails,
-                    StoreSummary = storeSummaryDetails
+                    StoreSummary = storeSummaryDetails,
+                    ClassSummary = classSummaryDetails
                 };
             }
             catch (Exception ex) when (ex is not ResponseStatusException)
@@ -798,13 +802,17 @@ namespace ScanPay.Subscription.Model
                 RaffleSummary raffleSummary = new RaffleSummary(organizationID, context);
                 SummaryDetailInfo raffleSummaryDetails = await raffleSummary.GetSummaryDetailInfoAsync(dtStart, dtEnd);
 
+                ClassSummary classSummary = new ClassSummary(organizationID, context);
+                SummaryDetailInfo classSummaryDetails = await classSummary.GetSummaryDetailInfoAsync(dtStart, dtEnd);
+
                 summary = new SubscriptionSummary()
                 {
                     AuctionSummary = auctionSummaryDetails,
                     CampaignSummary = campaignSummaryDetails,
                     EventSummary = eventSummaryDetails,
                     RaffleSummary = raffleSummaryDetails,
-                    StoreSummary = storeSummaryDetails
+                    StoreSummary = storeSummaryDetails,
+                    ClassSummary = classSummaryDetails
                 };
             }
             catch (Exception ex) when (ex is not ResponseStatusException)
