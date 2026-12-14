@@ -197,4 +197,5 @@
   <ItemGroup>
     <EmbeddedResource Include="Data/EmailPersonalizeDefaults.json" LogicalName="EmailPersonalizeDefaults.json" />
   </ItemGroup>
+  <ItemGroup><PackageReference Include="AWSSDK.SecretsManager" Version="4.0.0" /></ItemGroup>
 </Project>

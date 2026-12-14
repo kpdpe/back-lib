@@ -82,6 +82,13 @@ namespace ScanPay.DataModel.Model
             var changes = new Dictionary<string, object>();
             string status = eventType?.Trim().ToLowerInvariant() ?? "";
             if (status == "open" || status == "click") return changes;
+            // A spam complaint withdraws email consent; a bounce is a delivery failure,
+            // not a consent change. Provider suppression remains the sending authority.
+            if (status == "complaint" && contact.EmailOptIn)
+            {
+                changes[nameof(contact.EmailOptIn)] = false;
+                changes[nameof(contact.LastUpdateEmailOptin)] = timestamp;
+            }
             if (StatusPriority(status) > StatusPriority(contact.EmailDeliveryStatus))
                 changes[nameof(contact.EmailDeliveryStatus)] = status;
             if (StatusPriority(status) > 0 && timestamp > contact.LastContactDate)

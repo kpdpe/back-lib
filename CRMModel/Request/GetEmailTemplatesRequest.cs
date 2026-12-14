@@ -14,6 +14,9 @@ namespace ScanPay.CRM.Model
         [JsonProperty("account_id")]
         public string AccountID { get; set; } = DefaultValue.EMPTY_STRING;
 
+        [JsonProperty("metadata_only")]
+        public bool MetadataOnly { get; set; }
+
         [JsonProperty("template_kind")]
         public string TemplateKind { get; set; } = "";
         [JsonProperty("template_scope")]

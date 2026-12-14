@@ -11,6 +11,10 @@ namespace ScanPay.DataModel.Model
     [Alias("ScheduleNotification")]
     public class ScheduleNotificationDb
     {
+        public string NotifyAtUtc { get; set; } = "";
+        public string ScheduleLocal { get; set; } = "";
+        public string ScheduleTimeZone { get; set; } = "";
+
         public RecipientSummary? RecipientSummary { get; set; }
         public RecipientSummary? ExecutionRecipientSummary { get; set; }
         public string LastSentEmailID { get; set; } = "";

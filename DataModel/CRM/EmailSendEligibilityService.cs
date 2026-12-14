@@ -12,7 +12,7 @@ using System.Threading.Tasks;
 
 namespace ScanPay.DataModel.Model;
 
-public enum EmailMessageCategory { Marketing, Transactional }
+public enum EmailMessageCategory { Marketing, Transactional, Fundraising, Operational, Security, Test }
 
 public sealed record EmailSendEligibilityResult(bool IsAllowed, string SuppressionReason,
     string SuppressionScope, string Source, DateTime EvaluatedAtUtc);
@@ -27,6 +27,9 @@ public sealed class EmailSendEligibilityService
         this.client = client;
         this.environment = EnvironmentName(environment);
     }
+
+    public static bool RequiresMarketingConsent(EmailMessageCategory category) =>
+        category is EmailMessageCategory.Marketing or EmailMessageCategory.Fundraising or EmailMessageCategory.Test;
 
     public static string EnvironmentName(string value) => value?.ToLowerInvariant() switch
     {
@@ -54,35 +57,53 @@ public sealed class EmailSendEligibilityService
             Uri.EscapeDataString(category ?? "") + "::" + Normalize(email);
     }
 
-    private async Task<Dictionary<string, AttributeValue>> Read(string key, CancellationToken cancellationToken) =>
-        (await client.GetItemAsync(new GetItemRequest
+    private async Task<Dictionary<string, Dictionary<string, AttributeValue>>> ReadMany(IEnumerable<string> keys, CancellationToken cancellationToken)
+    {
+        var pending = keys.Distinct(StringComparer.Ordinal).Select(key => new Dictionary<string, AttributeValue> { ["Email"] = new(key) }).ToList();
+        var items = new Dictionary<string, Dictionary<string, AttributeValue>>(StringComparer.Ordinal);
+        for (int attempt = 0; attempt < 5 && pending.Count > 0; attempt++)
         {
-            TableName = "EmailSuppressionList", ConsistentRead = true,
-            Key = new() { ["Email"] = new AttributeValue(key) }
-        }, cancellationToken)).Item;
+            var response = await client.BatchGetItemAsync(new BatchGetItemRequest
+            {
+                RequestItems = new() { ["EmailSuppressionList"] = new KeysAndAttributes { Keys = pending, ConsistentRead = true } }
+            }, cancellationToken);
+            if (response.Responses?.TryGetValue("EmailSuppressionList", out var rows) == true)
+                foreach (var row in rows) items[row["Email"].S] = row;
+            pending = response.UnprocessedKeys?.GetValueOrDefault("EmailSuppressionList")?.Keys ?? new();
+            if (pending.Count > 0) await Task.Delay(25 * (attempt + 1), cancellationToken);
+        }
+        if (pending.Count > 0) throw new InvalidOperationException("Suppression checks could not complete; sending is blocked.");
+        return items;
+    }
 
     public async Task<EmailSendEligibilityResult> CanSendAsync(string organizationId, string recipientEmail,
         EmailMessageCategory category, CancellationToken cancellationToken = default, string subscriptionCategory = "")
     {
         string email = Normalize(recipientEmail);
-        var keys = new List<(string Key, string Scope)> { (Key(email), "global") };
-        if (category == EmailMessageCategory.Marketing && !string.IsNullOrWhiteSpace(organizationId))
+        var keys = new List<(string Key, string Scope)> { (Key(email), "global"), (environment + "|temporary|" + email, "global") };
+        if (RequiresMarketingConsent(category) && !string.IsNullOrWhiteSpace(organizationId))
         {
             keys.Add((Key(email, organizationId), "organization"));
             if (!string.IsNullOrWhiteSpace(subscriptionCategory))
                 keys.Add((Key(email, organizationId, subscriptionCategory), "subscription_category"));
         }
+        string pauseKey = RequiresMarketingConsent(category) && !string.IsNullOrWhiteSpace(organizationId)
+            ? environment + "|pause|" + Uri.EscapeDataString(organizationId) : null;
+        var readKeys = keys.Select(entry => entry.Key).ToList();
+        if (pauseKey != null) readKeys.Add(pauseKey);
+        // One consistent batch read replaces several network round trips; consent is never cached.
+        var items = await ReadMany(readKeys, cancellationToken);
         foreach (var entry in keys)
         {
             // Exceptions deliberately propagate: an outage is not permission to send.
-            var item = await Read(entry.Key, cancellationToken);
+            var item = items.GetValueOrDefault(entry.Key);
             if (item == null || item.Count == 0) continue;
             string reason = EffectiveReason(item, category);
             if (reason != "") return new(false, reason, entry.Scope, item.GetValueOrDefault("Source")?.S ?? "application", DateTime.UtcNow);
         }
-        if (category == EmailMessageCategory.Marketing && !string.IsNullOrWhiteSpace(organizationId))
+        if (RequiresMarketingConsent(category) && !string.IsNullOrWhiteSpace(organizationId))
         {
-            var pause = await Read(environment + "|pause|" + Uri.EscapeDataString(organizationId), cancellationToken);
+            var pause = items.GetValueOrDefault(pauseKey);
             if (pause?.GetValueOrDefault("IsActive")?.BOOL == true)
                 return new(false, "organization_paused", "organization", "policy", DateTime.UtcNow);
         }
@@ -95,8 +116,9 @@ public sealed class EmailSendEligibilityService
         if (item.GetValueOrDefault("HardBounce")?.BOOL == true) return "hard_bounce";
         if (item.GetValueOrDefault("SpamComplaint")?.BOOL == true) return "spam_complaint";
         if (item.TryGetValue("IsActive", out var active) && active.BOOL == false) return "";
+        if (item.GetValueOrDefault("Reason")?.S == "repeated_soft_bounce" && DateTimeOffset.TryParse(item.GetValueOrDefault("ExpiresAtUtc")?.S, out var expiry) && expiry <= DateTimeOffset.UtcNow) return "";
         string reason = (item.GetValueOrDefault("Reason")?.S ?? "manual_suppression").Replace('-', '_').ToLowerInvariant();
-        if (category == EmailMessageCategory.Transactional && (reason == "unsubscribe" || reason == "unsubscribed")) return "";
+        if (!RequiresMarketingConsent(category) && (reason == "unsubscribe" || reason == "unsubscribed")) return "";
         return reason;
     }
 
@@ -135,6 +157,25 @@ public sealed class EmailSendEligibilityService
         return await new EmailSendEligibilityService(client, AWSBaseClass.GetAlias(context)).CanSendAsync(organization, email, category);
     }
 
+    public async Task SuppressTemporaryAsync(string email, DateTime occurredUtc, string messageID, int days = 7)
+    {
+        if (days < 1 || days > 90) throw new ArgumentOutOfRangeException(nameof(days));
+        string expiry = occurredUtc.ToUniversalTime().AddDays(days).ToString("O");
+        // Separate key: expiration cannot release a complaint, hard bounce or unsubscribe.
+        try
+        {
+            await client.UpdateItemAsync(new UpdateItemRequest
+            {
+                TableName = "EmailSuppressionList", Key = new() { ["Email"] = new(environment + "|temporary|" + Normalize(email)) },
+                UpdateExpression = "SET #reason = :reason, IsActive = :yes, ExpiresAtUtc = :expiry, RelatedMessageID = :message, #source = :source, CreateDate = if_not_exists(CreateDate, :occurred), LastUpdate = :occurred",
+                ConditionExpression = "attribute_not_exists(ExpiresAtUtc) OR ExpiresAtUtc < :expiry",
+                ExpressionAttributeNames = new() { ["#reason"] = "Reason", ["#source"] = "Source" },
+                ExpressionAttributeValues = new() { [":reason"] = new("repeated_soft_bounce"), [":yes"] = new() { BOOL = true },
+                    [":expiry"] = new(expiry), [":message"] = new(messageID ?? ""), [":source"] = new("soft_bounce_policy"), [":occurred"] = new(occurredUtc.ToUniversalTime().ToString("O")) }
+            });
+        }
+        catch (ConditionalCheckFailedException) { /* Replays cannot shorten or extend the same event's expiry. */ }
+    }
     public async Task AcquireMarketingPermitAsync(string organization, int maximumPerSecond,
         CancellationToken cancellationToken = default)
     {

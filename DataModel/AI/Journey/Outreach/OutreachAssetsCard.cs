@@ -12,6 +12,9 @@ namespace ScanPay.DataModel.Model
         [JsonProperty("emails")]
         public List<OutreachEmailAsset> Emails { get; set; } = new();
 
+        [JsonProperty("sms_messages")]
+        public List<OutreachSmsAsset> SmsMessages { get; set; } = new();
+
         [JsonProperty("social_posts")]
         public List<OutreachSocialPostAsset> SocialPosts { get; set; } = new();
 

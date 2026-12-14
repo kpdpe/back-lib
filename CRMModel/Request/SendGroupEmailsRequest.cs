@@ -11,6 +11,8 @@ namespace ScanPay.CRM.Model
 {
     public class SendGroupEmailsRequest : LambdaRequest
     {
+        [JsonProperty("compose")] public Newtonsoft.Json.Linq.JObject Compose { get; set; }
+
         [JsonProperty("idempotency_key")] public string IdempotencyKey { get; set; } = "";
         [JsonProperty("sent_email_id")] public string SentEmailID { get; set; } = "";
 

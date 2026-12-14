@@ -17,6 +17,15 @@ namespace ScanPay.CRM.Model
         [JsonProperty("month")]
         public string Month { get; set; } = DefaultValue.EMPTY_STRING;
 
+        [JsonProperty("event_type")]
+        public string EventType { get; set; } = "";
+
+        [JsonProperty("issue_page")]
+        public int IssuePage { get; set; }
+
+        [JsonProperty("cursor")]
+        public string Cursor { get; set; } = "";
+
         [JsonProperty("email_type")]
         public string EmailType { get; set; } = DefaultValue.EMPTY_STRING;
 

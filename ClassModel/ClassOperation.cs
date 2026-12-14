@@ -2,11 +2,9 @@ using Amazon.DynamoDBv2.Model;
 using Amazon.Lambda.Core;
 using Amazon.SimpleEmailV2.Model;
 using Ical.Net;
-using Ical.Net.CalendarComponents;
 using Ical.Net.DataTypes;
 using Newtonsoft.Json;
 using ScanPay.Account.Model;
-using ScanPay.DataModel.Message;
 using ScanPay.DataModel.Model;
 using ScanPay.Event.Model;
 using ScanPay.File.Model;
@@ -19,7 +17,6 @@ using System.Data;
 using System.Linq;
 using System.Threading.Tasks;
 using static ScanPay.Utility.Model.ResponseStatusException;
-using Calendar = Ical.Net.Calendar;
 using WeekDay = Ical.Net.DataTypes.WeekDay;
 
 namespace ScanPay.Class.Model

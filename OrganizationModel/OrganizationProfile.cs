@@ -72,6 +72,21 @@ namespace ScanPay.Organization.Model
         [JsonProperty("print_logo_only")]
         public bool PrintLogoOnly { get; set; } = false;
 
+        [JsonProperty("generate_print_logo")]
+        public bool GeneratePrintLogo { get; set; }
+
+        [JsonProperty("logo_min_width")]
+        public int LogoMinWidth { get; set; }
+
+        [JsonProperty("logo_min_height")]
+        public int LogoMinHeight { get; set; }
+
+        [JsonProperty("enhanced_logo_url")]
+        public string EnhancedLogoUrl { get; set; } = "";
+
+        [JsonProperty("logo_generation_status")]
+        public string LogoGenerationStatus { get; set; } = "";
+
         [JsonProperty("print_logo_image_url")]
         public string PrintLogoImageUrl { get; set; } = DefaultValue.EMPTY_STRING;
 

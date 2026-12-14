@@ -57,6 +57,15 @@ namespace ScanPay.DataModel.Model
         [JsonProperty("email_count")]
         public int EmailCount { get; set; }
 
+        [JsonProperty("can_use_sms")]
+        public bool CanUseSms { get; set; }
+
+        [JsonProperty("sms_credits_remaining")]
+        public long SmsCreditsRemaining { get; set; }
+
+        [JsonProperty("can_use_social_post")]
+        public bool CanUseSocialPost { get; set; }
+
         [JsonProperty("sms_count")]
         public int SmsCount { get; set; }
 

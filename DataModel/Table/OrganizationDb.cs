@@ -35,6 +35,9 @@ namespace ScanPay.DataModel.Model
 
         public string PrintLogoUrl { get; set; } = DefaultValue.EMPTY_STRING;
 
+        // Either a pending job token, a failure marker or the generated sibling PNG URL.
+        public string EnhancedLogo { get; set; } = DefaultValue.EMPTY_STRING;
+
         public string ImageUrl { get; set; } = DefaultValue.EMPTY_STRING;
 
         public string VideoUrl { get; set; } = DefaultValue.EMPTY_STRING;

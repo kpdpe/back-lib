@@ -8,8 +8,12 @@ using System.Threading.Tasks;
 
 namespace ScanPay.DataModel.Model
 {
-    public class CRMEmailTemplate
-    {
+    public class CRMEmailTemplate
+    {
+        [JsonProperty("preview_text")] public string PreviewText { get; set; } = "";
+
+        [JsonIgnore]
+        public bool OperatorSharedTemplateEdit { get; set; }
         [JsonProperty("email_template_id")]
         public string EmailTemplateID { get; set; } = DefaultValue.EMPTY_STRING;
 

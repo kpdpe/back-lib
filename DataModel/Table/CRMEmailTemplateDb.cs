@@ -10,7 +10,8 @@ namespace ScanPay.DataModel.Model
 {
     [Alias("CRMEmailTemplate")]
     public class CRMEmailTemplateDb
-    {
+    {
+        public string PreviewText { get; set; } = "";
         [PrimaryKey]
         public string EmailTemplateID { get; set; } = DefaultValue.EMPTY_STRING;
 

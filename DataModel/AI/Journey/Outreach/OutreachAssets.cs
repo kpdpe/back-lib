@@ -12,6 +12,9 @@ namespace ScanPay.DataModel.Model
         [JsonProperty("emails")]
         public List<OutreachEmailAsset> Emails { get; set; } = new();
 
+        [JsonProperty("sms_messages")]
+        public List<OutreachSmsAsset> SmsMessages { get; set; } = new();
+
         [JsonProperty("social_posts")]
         public List<OutreachSocialPostAsset> SocialPosts { get; set; } = new();
 
@@ -143,8 +146,39 @@ namespace ScanPay.DataModel.Model
         }
     }
 
+    public class OutreachSmsAsset : OutreachAssetBase
+    {
+        [JsonProperty("body")]
+        public string Body { get; set; } = DefaultValue.EMPTY_STRING;
+
+        [JsonProperty("donor_groups")]
+        [JsonConverter(typeof(StringOrArrayJsonConverter))]
+        public List<string> DonorGroups { get; set; } = new();
+
+        [JsonProperty("day_number")]
+        public int DayNumber { get; set; } = 1;
+
+        [JsonProperty("batch_id")]
+        public string BatchID { get; set; } = DefaultValue.EMPTY_STRING;
+    }
+
     public class OutreachSocialPostAsset : OutreachAssetBase
     {
+        [JsonProperty("day_number")]
+        public int DayNumber { get; set; } = 1;
+
+        [JsonProperty("connection_id")]
+        public string ConnectionID { get; set; } = DefaultValue.EMPTY_STRING;
+
+        [JsonProperty("page_id")]
+        public string PageID { get; set; } = DefaultValue.EMPTY_STRING;
+
+        [JsonProperty("image_url")]
+        public string ImageUrl { get; set; } = DefaultValue.EMPTY_STRING;
+
+        [JsonProperty("social_post_id")]
+        public string SocialPostID { get; set; } = DefaultValue.EMPTY_STRING;
+
         [JsonProperty("platform")]
         public string Platform { get; set; } =
             DefaultValue.EMPTY_STRING;

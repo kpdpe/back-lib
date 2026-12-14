@@ -15,8 +15,14 @@ namespace ScanPay.CRM.Model
         public DonorContactGroup Group { get; set; }
         public string Destination { get; set; }
     }
+    public sealed class AudienceExclusion
+    {
+        public DonorContact Contact { get; set; }
+        public string Reason { get; set; }
+    }
     public class RecipientAudience
     {
+        public List<AudienceExclusion> Exclusions { get; set; } = new List<AudienceExclusion>();
         public RecipientSummary Summary { get; set; } = new RecipientSummary();
         public List<AudienceRecipient> Recipients { get; set; } = new List<AudienceRecipient>();
     }
@@ -40,12 +46,35 @@ namespace ScanPay.CRM.Model
                 var destination = runway == null || RecipientEligibility.MatchesRunway(contact.Runway, runway)
                     ? RecipientEligibility.Destination(contact, channel, countryCode)
                     : null;
-                if (destination == null) { result.Summary.ExcludedContactCount++; continue; }
-                if (!destinations.Add(destination)) { result.Summary.DuplicateDestinationCount++; continue; }
+                if (destination == null)
+                {
+                    result.Summary.ExcludedContactCount++;
+                    bool visible = runway == null || RecipientEligibility.MatchesRunway(contact.Runway, runway);
+                    result.Exclusions.Add(new AudienceExclusion { Contact = visible ? contact : null,
+                        Reason = visible && channel == "email" ? EmailExclusionReason(contact) : "unavailable" });
+                    continue;
+                }
+                if (!destinations.Add(destination))
+                {
+                    result.Summary.DuplicateDestinationCount++;
+                    result.Exclusions.Add(new AudienceExclusion { Contact = contact, Reason = "duplicate_address" });
+                    continue;
+                }
                 result.Recipients.Add(new AudienceRecipient { Contact = contact, Group = item.Group, Destination = destination });
             }
             result.Summary.EligibleRecipientCount = result.Recipients.Count;
             return result;
+        }
+
+        // Presentation only: Destination and the suppression service still decide eligibility.
+        private static string EmailExclusionReason(DonorContact contact)
+        {
+            if (!contact.IsActive || contact.IsArchived) return "inactive";
+            if (contact.IsSuppressed) return "suppressed";
+            if (contact.EmailOptIn != true) return "not_subscribed";
+            if (string.IsNullOrWhiteSpace(contact.Email)) return "missing_email";
+            if (!FormatValue.IsEmail(contact.Email.Trim())) return "invalid_email";
+            return "delivery_restriction";
         }
 
         public static async Task<RecipientAudience> ResolveRecipientAudienceAsync(string organizationID, string channel,
@@ -108,11 +137,15 @@ namespace ScanPay.CRM.Model
                 using var suppressionClient = clientOverride == null ? DbCRUD<EmailSuppressionListDb>.DBClient(context) : null;
                 var eligibility = new EmailSendEligibilityService(clientOverride ?? suppressionClient, GetAlias(context));
                 foreach (var recipient in audience.Recipients.ToList())
-                    if (!(await eligibility.CanSendAsync(organizationID, recipient.Destination, EmailMessageCategory.Marketing)).IsAllowed)
+                {
+                    var decision = await eligibility.CanSendAsync(organizationID, recipient.Destination, EmailMessageCategory.Marketing);
+                    if (!decision.IsAllowed)
                     {
+                        audience.Exclusions.Add(new AudienceExclusion { Contact = recipient.Contact, Reason = decision.SuppressionReason });
                         audience.Recipients.Remove(recipient);
                         audience.Summary.ExcludedContactCount++;
                     }
+                }
                 audience.Summary.EligibleRecipientCount = audience.Recipients.Count;
             }
             return audience;

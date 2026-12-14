@@ -431,6 +431,9 @@ namespace ScanPay.Organization.Model
                         LocationID = dbItem.LocationID,
                         LogoImageUrl = FormatValue.NotEmptyValue(dbItem.LogoUrl) ? dbItem.LogoUrl : "",
                         PrintLogoImageUrl = dbItem.PrintLogoUrl ?? "",
+                        EnhancedLogoUrl = dbItem.EnhancedLogo?.StartsWith("https://", StringComparison.Ordinal) == true ? dbItem.EnhancedLogo : "",
+                        LogoGenerationStatus = dbItem.EnhancedLogo?.StartsWith("pending:", StringComparison.Ordinal) == true
+                            ? "pending" : dbItem.EnhancedLogo == "failed" ? "failed" : "",
                         Address = addressStr,
                         ImageUrl = FormatValue.NotEmptyValue(dbItem.ImageUrl) ? dbItem.ImageUrl : S3FileLocation.DEFAULT_CAMPAIGN_IMAGE,
                         VideoUrl = FormatValue.NotEmptyValue(dbItem.VideoUrl) ? dbItem.VideoUrl : "",

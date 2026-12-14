@@ -10,6 +10,21 @@ namespace ScanPay.DataModel.Model
 {
     public class ScheduleNotification
     {
+        [JsonProperty("notify_at_utc")] public string NotifyAtUtc { get; set; } = "";
+        [JsonProperty("schedule_local")] public string ScheduleLocal { get; set; } = "";
+        [JsonProperty("schedule_time_zone")] public string ScheduleTimeZone { get; set; } = "";
+
+        // Older clients send only notify_date. A changed date must discard the old precise instant.
+        public bool ChangesLegacyDate(string existingDate)
+        {
+            if (!string.IsNullOrWhiteSpace(ScheduleLocal) || string.IsNullOrWhiteSpace(NotifyDate)) return false;
+            var formats = new[] { "yyyy-MM-dd", "yyyy-M-d" };
+            return !(DateTime.TryParseExact(NotifyDate, formats, System.Globalization.CultureInfo.InvariantCulture,
+                System.Globalization.DateTimeStyles.None, out var next) &&
+                DateTime.TryParseExact(existingDate, formats, System.Globalization.CultureInfo.InvariantCulture,
+                System.Globalization.DateTimeStyles.None, out var previous) && next.Date == previous.Date);
+        }
+
         [JsonProperty("recipient_summary")]
         public RecipientSummary? RecipientSummary { get; set; }
         [JsonProperty("execution_recipient_summary")]

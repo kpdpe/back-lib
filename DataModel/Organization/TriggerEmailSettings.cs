@@ -10,6 +10,8 @@ namespace ScanPay.DataModel.Model
 {
     public class TriggerEmailSettings
     {
+        [JsonProperty("template_overrides")] public Dictionary<string, string> TemplateOverrides { get; set; } = new();
+
         [JsonProperty("open_raffle")]
         public bool OpenRaffle { get; set; } = false;
 
