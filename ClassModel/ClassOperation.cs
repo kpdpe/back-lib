@@ -1580,11 +1580,26 @@ namespace ScanPay.Class.Model
                         activeClassDate = dbActiveClass.DateTime;
                     }
 
-                    await DbCRUD<SignupOrderItemDb>.UpdateAsync(signupOrderItemDb.SignupOrderItemID, context, put: () => new SignupOrderItemDb
+                    // Backfill is best-effort and must never break reading
+                    // the item: writing a null ActiveClassDate over a null
+                    // one is pointless, and DynamoDB rejects the update
+                    // for some rows ("Schema violation"), which used to
+                    // fail the whole order read (seen in GIVE-2980 sends).
+                    if (activeClassDate.HasValue)
                     {
-                        ActiveClassDate = activeClassDate,
-                        LastUpdate = DefaultValue.UtcNow()
-                    });
+                        try
+                        {
+                            await DbCRUD<SignupOrderItemDb>.UpdateAsync(signupOrderItemDb.SignupOrderItemID, context, put: () => new SignupOrderItemDb
+                            {
+                                ActiveClassDate = activeClassDate,
+                                LastUpdate = DefaultValue.UtcNow()
+                            });
+                        }
+                        catch (Exception ex)
+                        {
+                            Logger.Error($"ClassManager::SignupOrderItemFromDb backfill {signupOrderItemDb.SignupOrderItemID}", ex, context);
+                        }
+                    }
                 }
 
                 signupOrderItem = new SignupOrderItem()
