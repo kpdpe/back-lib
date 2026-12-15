@@ -854,9 +854,9 @@ namespace ScanPay.Subscription.Model
                                 Month = dtYearMonth,
                                 Activity = new ChannelActivity()
                                 {
-                                    CreatedCount = activity.AuctionsCreated + activity.CampaignsCreated + activity.RafflesCreated + activity.StoresCreated + activity.TicketEventsCreated,
-                                    RunningCount = activity.AuctionsOpened + activity.CampaignsOpened + activity.RafflesOpened + activity.StoresOpened + activity.TicketEventsOpened,
-                                    ExpiredCount = activity.AuctionsClosed + activity.CampaignsClosed + activity.RafflesClosed + activity.StoresClosed + activity.TicketEventsClosed
+                                    CreatedCount = activity.AuctionsCreated + activity.CampaignsCreated + activity.RafflesCreated + activity.StoresCreated + activity.TicketEventsCreated + activity.ClassesCreated,
+                                    RunningCount = activity.AuctionsOpened + activity.CampaignsOpened + activity.RafflesOpened + activity.StoresOpened + activity.TicketEventsOpened + activity.ClassesOpened,
+                                    ExpiredCount = activity.AuctionsClosed + activity.CampaignsClosed + activity.RafflesClosed + activity.StoresClosed + activity.TicketEventsClosed + activity.ClassesClosed
                                 }
                             };
 
