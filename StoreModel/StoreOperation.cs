@@ -1179,10 +1179,16 @@ namespace ScanPay.Store.Model
                                 imageUrl = await FileOperation.UploadChannelImageAsync(accountID, ImageType.TypeToString(ImageType.Type.StoreFrontItem), item.StoreFrontItemID, item.Image, item.ImageUri, context);
                             }
 
-                            // check if attributes has changed - if changed, adjust inventory field items accordingly
+                            // Use the quantities submitted with the item (GIVE-3098);
+                            // only rebuild the matrix from stored values when the
+                            // request carries no inventory rows.
                             if(item.ManageInventory)
                             {
-                                if(FormatValue.NotNull(item.Attributes))
+                                if(FormatValue.NotNull(item.InventoryFieldItems))
+                                {
+                                    inventoryFieldItems = item.InventoryFieldItems;
+                                }
+                                else if(FormatValue.NotNull(item.Attributes))
                                 {
 
                                     if (FormatValue.NotNull(dbItem.Attributes))
