@@ -328,15 +328,19 @@ namespace ScanPay.Account.Model
             {
                 if (FormatValue.NotEmptyValue(accountID))
                 {
+                    // A stored profile carries image URLs, not base64. Only
+                    // upload when the caller supplied new base64 data; sending
+                    // a URL to the upload Lambda fails Base-64 decoding and
+                    // broke store checkout address saving (GIVE-3101).
                     string profileImageUrl = "";
-                    if (FormatValue.NotEmptyValue(profile.Image))
+                    if (FormatValue.NotEmptyValue(profile.Image) && !profile.Image.StartsWith("http", StringComparison.OrdinalIgnoreCase))
                     {
                         // upload the image 
                         profileImageUrl = await UploadProfileImageAsync(accountID, profile.Image, context);
                     }
 
                     string bioImageUrl = "";
-                    if (FormatValue.NotEmptyValue(profile.BioImage))
+                    if (FormatValue.NotEmptyValue(profile.BioImage) && !profile.BioImage.StartsWith("http", StringComparison.OrdinalIgnoreCase))
                     {
                         // upload the image 
                         bioImageUrl = await UploadBioImageAsync(accountID, profile.BioImage, context);
